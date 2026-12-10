@@ -1,0 +1,11 @@
+step,action,affected_records,records_remaining
+Initial dataset,Create working copy,0,290666
+Duplicate removal,Remove exact duplicate rows,6,290660
+Invalid restaurant identifier,Exclude from inspection-event dataset,0,290660
+Missing inspection date,Exclude from inspection-event dataset,0,290660
+Placeholder inspection date,Exclude from inspection-event dataset,3880,286780
+Missing inspection type,Exclude from inspection-event dataset,0,286780
+Inspection date after record date,Exclude from inspection-event dataset,0,286780
+Score validity,Replace negative or non-finite scores with missing,0,286780
+Borough validity,Replace unexpected borough labels with missing,0,286780
+Coordinate validity,Standardize invalid or incomplete coordinate pairs,3275,286780

@@ -1,0 +1,14 @@
+Metric,Count
+Original raw records,290666
+Cleaned raw records,286780
+Documented violation records,284490
+Reconstructed inspection events,91822
+Restaurants with inspection history,26640
+Inspections with valid scores,82118
+Inspections with recorded grades,54469
+Inspections with standard grades,50634
+Inspection outcome conflicts,2
+Same-day inspection events,17192
+Restaurants with at least 2 inspection dates,22932
+Restaurants with at least 3 inspection dates,17565
+Restaurants with at least 5 inspection dates,3961

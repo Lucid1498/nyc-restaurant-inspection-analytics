@@ -1,0 +1,9 @@
+Metric,Count
+Eligible raw records,286786
+Candidate inspection events,91822
+Single-record inspection groups,19289
+Multi-record inspection groups,72533
+Groups with conflicting scores,2
+Groups with conflicting grades,0
+Groups with no recorded score,9702
+Groups with no recorded grade,37353

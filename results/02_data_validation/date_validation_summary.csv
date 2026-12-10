@@ -1,0 +1,4 @@
+variable,missing_original,parsing_failures,successfully_parsed,minimum_date,maximum_date
+inspection_date,0,0,290666,1900-01-01,2025-10-21
+grade_date,156458,0,134208,2015-09-24,2025-10-21
+record_date,0,0,290666,2025-10-22,2025-10-22

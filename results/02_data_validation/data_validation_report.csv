@@ -1,0 +1,29 @@
+category,Validation check,Affected records
+Identifiers,Missing restaurant identifiers,0
+Identifiers,Unexpected identifier format,0
+Identifiers,Valid identifier format,290666
+Identifiers,Unique non-null identifiers,30520
+Dates,Placeholder inspection dates,3880
+Dates,Non-placeholder parsed inspection dates,286786
+Dates,Inspection date after record date,0
+Dates,Grade date before inspection date,0
+Dates,Grade date after record date,0
+Scores,Missing original scores,16271
+Scores,Non-numeric scores,0
+Scores,Non-finite scores,0
+Scores,Negative scores,0
+Scores,Fractional scores,0
+Scores,Scores equal to zero,6714
+Scores,Scores above 100,1601
+Borough,Missing borough,0
+Borough,Unexpected borough category,19
+Borough,Recognized borough,290647
+Coordinates,Missing coordinate pair,442
+Coordinates,Zero-valued coordinates,2966
+Coordinates,Invalid global coordinate range,0
+Coordinates,Outside approximate NYC bounds,0
+Violations,Missing violation code,6170
+Violations,Missing violation description,6170
+Violations,Violation code without description,0
+Violations,Description without violation code,0
+Violations,Critical flag without violation code,0
