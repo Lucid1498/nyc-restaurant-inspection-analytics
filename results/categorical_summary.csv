@@ -1,0 +1,7 @@
+variable,unique_categories,most_frequent_category,most_frequent_count,missing_count,missing_pct
+boro,6,Manhattan,107544,0,0.0
+cuisine_description,90,American,45260,3880,1.3348654469390984
+inspection_type,34,Cycle Inspection / Initial Inspection,152842,3880,1.3348654469390984
+action,5,Violations were cited in the following area(s).,271091,3880,1.3348654469390984
+critical_flag,3,Critical,153752,0,0.0
+grade,6,A,96127,148784,51.187273365305884

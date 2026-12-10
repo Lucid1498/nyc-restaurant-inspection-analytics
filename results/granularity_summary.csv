@@ -1,0 +1,6 @@
+Metric,Count
+Total raw records,290666
+Exact duplicate records,6
+Unique restaurant identifiers,30520
+Records with repeated restaurant identifiers,286174
+Distinct complete candidate inspection keys,91822
