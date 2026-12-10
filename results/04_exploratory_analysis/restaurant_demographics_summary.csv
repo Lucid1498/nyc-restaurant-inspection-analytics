@@ -1,0 +1,8 @@
+Metric,Count
+Unique establishments,30520
+Establishments with known borough,30501
+Establishments with known cuisine,26640
+Establishments with inspection history,26640
+Establishments without usable inspection history,3880
+Establishments with conflicting borough labels,0
+Establishments with conflicting cuisine labels,0

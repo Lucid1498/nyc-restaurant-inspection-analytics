@@ -1,0 +1,7 @@
+same_inspection_type,observed_change,inspection_pair_count,pair_share_pct
+False,Higher subsequent score,12891,38.42095851216023
+False,Lower subsequent score,19395,57.80579399141631
+False,Unchanged score,1266,3.773247496423462
+True,Higher subsequent score,7776,54.652797301096435
+True,Lower subsequent score,4991,35.078718020804054
+True,Unchanged score,1461,10.268484678099522

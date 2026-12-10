@@ -1,0 +1,6 @@
+variable,score,violation_record_count,unique_violation_codes,critical_violation_count,noncritical_violation_count
+score,82118,82118,82118,82118,82118
+violation_record_count,82118,91822,91822,91822,91822
+unique_violation_codes,82118,91822,91822,91822,91822
+critical_violation_count,82118,91822,91822,91822,91822
+noncritical_violation_count,82118,91822,91822,91822,91822

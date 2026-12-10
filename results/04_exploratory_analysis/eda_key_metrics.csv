@@ -1,0 +1,16 @@
+category,metric,value,unit
+Establishments,Unique establishments in inventory,30520.0,establishments
+Establishments,Restaurants with inspection history,26640.0,establishments
+Inspections,Reconstructed inspection events,91822.0,inspections
+Inspections,Mean inspections per restaurant with history,3.446771771771772,inspections
+Outcomes,Mean inspection score,17.541342945517425,score
+Outcomes,Median inspection score,12.0,score
+Outcomes,Inspections with usable score,82118.0,inspections
+Outcomes,Inspections with standard grade,50634.0,inspections
+Violations,Documented violation records,284490.0,records
+Violations,Documented violations per inspection,3.098277101348261,records per inspection
+Violations,Inspections with documented critical violations,77.77330051621615,percentage
+Historical coverage,Restaurants with at least two inspection dates,22932.0,establishments
+Historical patterns,Restaurants with recurring documented violations,19094.0,establishments
+Historical patterns,Consecutive observed scored inspection pairs,47780.0,inspection pairs
+Historical patterns,Consecutive observed standard grade pairs,23531.0,inspection pairs
