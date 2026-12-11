@@ -1,0 +1,10 @@
+metric,count
+Historical inspection-day observations,82992
+Observations with subsequent inspection date,56352
+Observations without subsequent inspection date,26640
+Prediction candidate observations,56352
+Restaurants represented in candidate dataset,22932
+Candidates with single-event target date,51212
+Candidates with usable target score,50394
+Candidates with recorded standard target grade,34617
+Candidates with available historical score,56302

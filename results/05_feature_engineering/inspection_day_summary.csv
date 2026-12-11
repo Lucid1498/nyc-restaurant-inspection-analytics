@@ -1,0 +1,9 @@
+metric,value
+Reconstructed inspection events,91822
+Distinct restaurant inspection days,82992
+Single-event inspection days,74630
+Multiple-event inspection days,8362
+Inspection days with usable scores,82118
+Restaurants represented,26640
+Earliest inspection date,2015-09-24
+Latest inspection date,2025-10-21

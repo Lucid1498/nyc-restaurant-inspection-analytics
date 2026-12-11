@@ -1,0 +1,53 @@
+feature,data_type,non_null_count,missing_count,missing_pct,unique_values,feature_group,feature_type
+historical_score_std,float64,33292,23060,40.9213515048268,5407,Historical scores,Numerical
+historical_latest_score_change,float64,33292,23060,40.9213515048268,243,Historical scores,Numerical
+historical_previous_score,float64,33292,23060,40.9213515048268,134,Historical scores,Numerical
+recent_score_std,float64,33292,23060,40.9213515048268,2823,Historical scores,Numerical
+historical_mean_inspection_gap_days,float64,33420,22932,40.694207836456556,2840,Historical inspection activity,Numerical
+days_since_previous_inspection,float64,33420,22932,40.694207836456556,811,Historical inspection activity,Numerical
+latest_day_repeated_code_share,float64,55205,1147,2.035420215786485,70,Historical violation recurrence,Numerical
+historical_recurring_code_share,float64,56137,215,0.3815303804656445,146,Historical violation recurrence,Numerical
+historical_critical_violation_share,double[pyarrow],56137,215,0.3815303804656445,337,Historical violations,Numerical
+historical_mean_score,float64,56302,50,0.08872799545712663,956,Historical scores,Numerical
+historical_score_range,float64,56302,50,0.08872799545712663,139,Historical scores,Numerical
+historical_min_score,float64,56302,50,0.08872799545712663,131,Historical scores,Numerical
+days_since_latest_score,float64,56302,50,0.08872799545712663,312,Historical scores,Numerical
+recent_mean_score,float64,56302,50,0.08872799545712663,356,Historical scores,Numerical
+historical_latest_score,float64,56302,50,0.08872799545712663,140,Historical scores,Numerical
+historical_max_score,float64,56302,50,0.08872799545712663,140,Historical scores,Numerical
+historical_median_score,float64,56302,50,0.08872799545712663,214,Historical scores,Numerical
+historical_coverage_days,int64,56352,0,0.0,1079,Historical inspection activity,Numerical
+historical_inspection_dates,int64,56352,0,0.0,14,Historical inspection activity,Numerical
+historical_inspection_count,int64,56352,0,0.0,15,Historical inspection activity,Numerical
+reference_weekday,int32,56352,0,0.0,7,Historical inspection activity,Numerical
+historical_events_per_inspection_day,float64,56352,0,0.0,40,Historical inspection activity,Numerical
+reference_month,int32,56352,0,0.0,12,Historical inspection activity,Numerical
+reference_quarter,int32,56352,0,0.0,4,Historical inspection activity,Numerical
+historical_scored_days,int64,56352,0,0.0,15,Historical scores,Numerical
+historical_scored_inspection_count,int64,56352,0,0.0,15,Historical scores,Numerical
+historical_score_availability,float64,56352,0,0.0,40,Historical scores,Numerical
+historical_total_violations,int64,56352,0,0.0,68,Historical violations,Numerical
+historical_total_unknown_criticality,int64[pyarrow],56352,0,0.0,8,Historical violations,Numerical
+historical_inspections_with_critical,int64[pyarrow],56352,0,0.0,12,Historical violations,Numerical
+historical_mean_violations,float64,56352,0,0.0,269,Historical violations,Numerical
+historical_inspections_with_violations,int64,56352,0,0.0,16,Historical violations,Numerical
+historical_mean_critical_violations,double[pyarrow],56352,0,0.0,207,Historical violations,Numerical
+historical_critical_inspection_rate,double[pyarrow],56352,0,0.0,45,Historical violations,Numerical
+historical_total_noncritical_violations,int64[pyarrow],56352,0,0.0,31,Historical violations,Numerical
+historical_total_critical_violations,int64[pyarrow],56352,0,0.0,46,Historical violations,Numerical
+latest_day_mean_violations,float64,56352,0,0.0,40,Historical violations,Numerical
+historical_documented_violation_rate,float64,56352,0,0.0,39,Historical violations,Numerical
+latest_day_mean_critical_violations,double[pyarrow],56352,0,0.0,28,Historical violations,Numerical
+latest_day_has_critical_violation,int64,56352,0,0.0,2,Historical violations,Numerical
+recent_critical_inspection_rate,float64,56352,0,0.0,15,Historical violations,Numerical
+recent_vs_historical_violation_change,float64,56352,0,0.0,819,Historical violations,Numerical
+recent_mean_violations,float64,56352,0,0.0,111,Historical violations,Numerical
+recent_mean_critical_violations,float64,56352,0,0.0,80,Historical violations,Numerical
+historical_recurring_violation_codes,int64,56352,0,0.0,18,Historical violation recurrence,Numerical
+historical_unique_violation_codes,int64,56352,0,0.0,32,Historical violation recurrence,Numerical
+latest_day_repeated_violation_codes,int64,56352,0,0.0,13,Historical violation recurrence,Numerical
+latest_day_unique_violation_codes,int64,56352,0,0.0,20,Historical violation recurrence,Numerical
+historical_boro,string,56352,0,0.0,5,Historical categorical characteristics,Categorical
+historical_cuisine,string,56352,0,0.0,89,Historical categorical characteristics,Categorical
+historical_latest_inspection_type,string,56352,0,0.0,25,Historical categorical characteristics,Categorical
+latest_day_inspection_count,int64,56352,0,0.0,4,Historical inspection context,Numerical

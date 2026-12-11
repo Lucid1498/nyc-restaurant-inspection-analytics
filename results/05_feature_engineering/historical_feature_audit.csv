@@ -1,0 +1,10 @@
+check,observations_checked,passed_checks,failed_checks,pass_rate_pct
+critical_violations,100,100,0,100.0
+documented_violations,100,100,0,100.0
+historical_mean_score,100,100,0,100.0
+inspection_count,100,100,0,100.0
+inspection_dates,100,100,0,100.0
+latest_score,100,100,0,100.0
+recent_mean_score,100,100,0,100.0
+recurring_violation_codes,100,100,0,100.0
+unique_violation_codes,100,100,0,100.0

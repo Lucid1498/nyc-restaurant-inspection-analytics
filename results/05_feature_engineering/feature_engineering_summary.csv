@@ -1,0 +1,9 @@
+metric,value
+Historical inspection-day observations,82992
+Prediction candidate observations,56352
+Restaurants represented in prediction candidates,22932
+Total candidate predictors,52
+Numerical candidate predictors,49
+Categorical candidate predictors,3
+Independent feature checks performed,900
+Independent feature checks failed,0
