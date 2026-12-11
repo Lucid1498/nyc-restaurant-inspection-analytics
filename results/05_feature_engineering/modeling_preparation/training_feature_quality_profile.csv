@@ -1,0 +1,53 @@
+feature,feature_type,non_null_count,missing_count,missing_pct,distinct_non_null_values,all_missing,constant_feature,retained_for_modeling,feature_group
+historical_inspection_dates,Numerical,30784,0,0.0,9,False,False,True,Historical inspection activity
+historical_inspection_count,Numerical,30784,0,0.0,12,False,False,True,Historical inspection activity
+historical_coverage_days,Numerical,30784,0,0.0,1016,False,False,True,Historical inspection activity
+days_since_previous_inspection,Numerical,15561,15223,49.451013513513516,734,False,False,True,Historical inspection activity
+historical_mean_inspection_gap_days,Numerical,15561,15223,49.451013513513516,1946,False,False,True,Historical inspection activity
+historical_events_per_inspection_day,Numerical,30784,0,0.0,22,False,False,True,Historical inspection activity
+reference_month,Numerical,30784,0,0.0,12,False,False,True,Historical inspection activity
+reference_quarter,Numerical,30784,0,0.0,4,False,False,True,Historical inspection activity
+reference_weekday,Numerical,30784,0,0.0,7,False,False,True,Historical inspection activity
+historical_scored_inspection_count,Numerical,30784,0,0.0,10,False,False,True,Historical scores
+historical_scored_days,Numerical,30784,0,0.0,10,False,False,True,Historical scores
+historical_score_availability,Numerical,30784,0,0.0,23,False,False,True,Historical scores
+historical_latest_score,Numerical,30745,39,0.1266891891891892,101,False,False,True,Historical scores
+days_since_latest_score,Numerical,30745,39,0.1266891891891892,181,False,False,True,Historical scores
+historical_mean_score,Numerical,30745,39,0.1266891891891892,539,False,False,True,Historical scores
+historical_median_score,Numerical,30745,39,0.1266891891891892,149,False,False,True,Historical scores
+historical_min_score,Numerical,30745,39,0.1266891891891892,85,False,False,True,Historical scores
+historical_max_score,Numerical,30745,39,0.1266891891891892,116,False,False,True,Historical scores
+historical_score_std,Numerical,15470,15314,49.74662162162162,2382,False,False,True,Historical scores
+historical_score_range,Numerical,30745,39,0.1266891891891892,110,False,False,True,Historical scores
+recent_mean_score,Numerical,30745,39,0.1266891891891892,260,False,False,True,Historical scores
+recent_score_std,Numerical,15470,15314,49.74662162162162,1462,False,False,True,Historical scores
+historical_previous_score,Numerical,15470,15314,49.74662162162162,108,False,False,True,Historical scores
+historical_latest_score_change,Numerical,15470,15314,49.74662162162162,186,False,False,True,Historical scores
+historical_total_violations,Numerical,30784,0,0.0,51,False,False,True,Historical violations
+historical_total_critical_violations,Numerical,30784,0,0.0,34,False,False,True,Historical violations
+historical_total_noncritical_violations,Numerical,30784,0,0.0,24,False,False,True,Historical violations
+historical_total_unknown_criticality,Numerical,30784,0,0.0,5,False,False,True,Historical violations
+historical_inspections_with_critical,Numerical,30784,0,0.0,9,False,False,True,Historical violations
+historical_inspections_with_violations,Numerical,30784,0,0.0,13,False,False,True,Historical violations
+historical_mean_violations,Numerical,30784,0,0.0,156,False,False,True,Historical violations
+historical_mean_critical_violations,Numerical,30784,0,0.0,112,False,False,True,Historical violations
+historical_critical_inspection_rate,Numerical,30784,0,0.0,28,False,False,True,Historical violations
+historical_documented_violation_rate,Numerical,30784,0,0.0,19,False,False,True,Historical violations
+historical_critical_violation_share,Numerical,30655,129,0.4190488565488566,196,False,False,True,Historical violations
+latest_day_mean_violations,Numerical,30784,0,0.0,33,False,False,True,Historical violations
+latest_day_mean_critical_violations,Numerical,30784,0,0.0,22,False,False,True,Historical violations
+latest_day_has_critical_violation,Numerical,30784,0,0.0,2,False,False,True,Historical violations
+recent_mean_violations,Numerical,30784,0,0.0,85,False,False,True,Historical violations
+recent_mean_critical_violations,Numerical,30784,0,0.0,62,False,False,True,Historical violations
+recent_critical_inspection_rate,Numerical,30784,0,0.0,12,False,False,True,Historical violations
+recent_vs_historical_violation_change,Numerical,30784,0,0.0,353,False,False,True,Historical violations
+historical_unique_violation_codes,Numerical,30784,0,0.0,26,False,False,True,Historical violation recurrence
+historical_recurring_violation_codes,Numerical,30784,0,0.0,15,False,False,True,Historical violation recurrence
+latest_day_unique_violation_codes,Numerical,30784,0,0.0,16,False,False,True,Historical violation recurrence
+latest_day_repeated_violation_codes,Numerical,30784,0,0.0,11,False,False,True,Historical violation recurrence
+historical_recurring_code_share,Numerical,30655,129,0.4190488565488566,102,False,False,True,Historical violation recurrence
+latest_day_repeated_code_share,Numerical,30348,436,1.4163201663201663,51,False,False,True,Historical violation recurrence
+historical_boro,Categorical,30784,0,0.0,5,False,False,True,Historical categorical characteristics
+historical_cuisine,Categorical,30784,0,0.0,89,False,False,True,Historical categorical characteristics
+historical_latest_inspection_type,Categorical,30784,0,0.0,21,False,False,True,Historical categorical characteristics
+latest_day_inspection_count,Numerical,30784,0,0.0,4,False,False,True,Historical inspection context

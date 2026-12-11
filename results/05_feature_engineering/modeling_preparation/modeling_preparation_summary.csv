@@ -1,0 +1,17 @@
+metric,value
+Original eligible modeling observations,44002.0
+Training observations,30784.0
+Validation observations,632.0
+Test observations,797.0
+Temporal boundary exclusions,11789.0
+Retained modeling observations,32213.0
+Modeling population retention percentage,73.20803599836371
+Original historical predictors,52.0
+Active modeling predictors,52.0
+Excluded modeling predictors,0.0
+Active numerical predictors,49.0
+Active categorical predictors,3.0
+Transformed linear-model predictors,181.0
+Transformed tree-model predictors,181.0
+Partition validation checks passed,35.0
+Preprocessing validation checks passed,10.0

@@ -1,0 +1,3 @@
+configuration,original_predictors,transformed_predictors,training_observations,validation_observations,sparse_matrix,numerical_scaling
+Linear,52,181,30784,632,True,True
+Tree,52,181,30784,632,True,False

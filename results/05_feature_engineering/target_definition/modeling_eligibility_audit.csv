@@ -1,0 +1,7 @@
+criterion,starting_candidates,excluded_candidates,retained_candidates,retained_pct_of_initial
+Invalid chronological relationship,56352,0,56352,100.0
+Multiple-event or ambiguous target date,56352,5140,51212,90.87876206700739
+Unavailable target inspection identifier,51212,0,51212,90.87876206700739
+Ineligible target inspection type,51212,7210,44002,78.08418512208972
+Unavailable target inspection score,44002,0,44002,78.08418512208972
+Invalid numerical target score,44002,0,44002,78.08418512208972

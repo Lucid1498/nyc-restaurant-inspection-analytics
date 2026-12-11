@@ -1,0 +1,53 @@
+feature,feature_group,feature_type,description,availability,modeling_role,retained_for_modeling,exclusion_reason,final_modeling_role
+historical_inspection_dates,Historical inspection activity,Numerical,Number of observed inspection dates through the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_inspection_count,Historical inspection activity,Numerical,Number of observed inspection events through the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_coverage_days,Historical inspection activity,Numerical,Days between first observed inspection and reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+days_since_previous_inspection,Historical inspection activity,Numerical,Days between the latest two observed inspection dates.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_mean_inspection_gap_days,Historical inspection activity,Numerical,Mean gap between observed historical inspection dates.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_events_per_inspection_day,Historical inspection activity,Numerical,Mean inspection events per observed historical inspection date.,Through historical reference date,Candidate predictor,True,,Active predictor
+reference_month,Historical inspection activity,Numerical,Calendar month of the historical reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+reference_quarter,Historical inspection activity,Numerical,Calendar quarter of the historical reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+reference_weekday,Historical inspection activity,Numerical,Weekday of the historical reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_scored_inspection_count,Historical scores,Numerical,Number of historical inspection events with usable scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_scored_days,Historical scores,Numerical,Number of historical inspection dates with usable scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_score_availability,Historical scores,Numerical,Fraction of historical inspection events with usable scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_latest_score,Historical scores,Numerical,Mean score from the most recent scored inspection date.,Through historical reference date,Candidate predictor,True,,Active predictor
+days_since_latest_score,Historical scores,Numerical,Days since the most recent scored inspection date.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_mean_score,Historical scores,Numerical,Mean of historical inspection-day mean scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_median_score,Historical scores,Numerical,Median of historical inspection-day mean scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_min_score,Historical scores,Numerical,Minimum historical inspection-day mean score.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_max_score,Historical scores,Numerical,Maximum historical inspection-day mean score.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_score_std,Historical scores,Numerical,Sample standard deviation of historical inspection-day mean scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_score_range,Historical scores,Numerical,Difference between maximum and minimum historical day mean scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+recent_mean_score,Historical scores,Numerical,Mean score across up to three most recent scored inspection days.,Through historical reference date,Candidate predictor,True,,Active predictor
+recent_score_std,Historical scores,Numerical,Sample standard deviation across up to three recent scored days.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_previous_score,Historical scores,Numerical,Mean score from the second most recent scored inspection day.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_latest_score_change,Historical scores,Numerical,Difference between the two most recent available day mean scores.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_total_violations,Historical violations,Numerical,Cumulative documented historical violation records.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_total_critical_violations,Historical violations,Numerical,Cumulative documented critical violation records.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_total_noncritical_violations,Historical violations,Numerical,Cumulative documented non-critical violation records.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_total_unknown_criticality,Historical violations,Numerical,Cumulative violations with unknown criticality.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_inspections_with_critical,Historical violations,Numerical,Historical inspection events containing documented critical violations.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_inspections_with_violations,Historical violations,Numerical,Historical inspection events containing documented violations.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_mean_violations,Historical violations,Numerical,Mean documented violation records per historical inspection event.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_mean_critical_violations,Historical violations,Numerical,Mean documented critical violation records per historical inspection.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_critical_inspection_rate,Historical violations,Numerical,Fraction of historical inspections with documented critical violations.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_documented_violation_rate,Historical violations,Numerical,Fraction of historical inspections with documented violations.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_critical_violation_share,Historical violations,Numerical,Fraction of historical documented violation records classified as critical.,Through historical reference date,Candidate predictor,True,,Active predictor
+latest_day_mean_violations,Historical violations,Numerical,Mean documented violation records per event on the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+latest_day_mean_critical_violations,Historical violations,Numerical,Mean documented critical violations per event on the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+latest_day_has_critical_violation,Historical violations,Numerical,Indicator of documented critical violations on the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+recent_mean_violations,Historical violations,Numerical,Mean violation records per event across up to three recent inspection days.,Through historical reference date,Candidate predictor,True,,Active predictor
+recent_mean_critical_violations,Historical violations,Numerical,Mean critical violation records per event across recent inspection days.,Through historical reference date,Candidate predictor,True,,Active predictor
+recent_critical_inspection_rate,Historical violations,Numerical,Fraction of recent inspection events with documented critical violations.,Through historical reference date,Candidate predictor,True,,Active predictor
+recent_vs_historical_violation_change,Historical violations,Numerical,Recent mean violations minus cumulative historical mean violations.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_unique_violation_codes,Historical violation recurrence,Numerical,Number of distinct violation codes documented historically.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_recurring_violation_codes,Historical violation recurrence,Numerical,Historical violation codes observed on at least two distinct dates.,Through historical reference date,Candidate predictor,True,,Active predictor
+latest_day_unique_violation_codes,Historical violation recurrence,Numerical,Distinct documented violation codes on the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+latest_day_repeated_violation_codes,Historical violation recurrence,Numerical,Reference-date violation codes previously documented for the establishment.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_recurring_code_share,Historical violation recurrence,Numerical,Fraction of distinct historical violation codes documented repeatedly.,Through historical reference date,Candidate predictor,True,,Active predictor
+latest_day_repeated_code_share,Historical violation recurrence,Numerical,Fraction of reference-date codes previously documented.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_boro,Historical categorical characteristics,Categorical,Most recent available historical borough assignment.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_cuisine,Historical categorical characteristics,Categorical,Most recent available historical cuisine category.,Through historical reference date,Candidate predictor,True,,Active predictor
+historical_latest_inspection_type,Historical categorical characteristics,Categorical,Inspection type or mixed-type indicator on the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor
+latest_day_inspection_count,Historical inspection context,Numerical,Number of reconstructed inspection events on the reference date.,Through historical reference date,Candidate predictor,True,,Active predictor

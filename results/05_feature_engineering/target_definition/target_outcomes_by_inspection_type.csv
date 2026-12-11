@@ -1,0 +1,3 @@
+target_inspection_type,observation_count,unique_restaurants,mean_target_score,median_target_score,target_score_std,unfavorable_count,unfavorable_rate,median_future_inspection_gap,unfavorable_rate_pct,population_share_pct
+Cycle Inspection / Initial Inspection,28445,19536,16.949129899806643,12.0,13.302241692724007,10631,0.3737387941641765,449.0,37.37387941641765,64.64478887323304
+Cycle Inspection / Re-inspection,15557,11712,16.294079835443853,12.0,12.312913613475926,5324,0.34222536478755544,155.0,34.22253647875554,35.35521112676697

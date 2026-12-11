@@ -1,0 +1,36 @@
+validation_check,passed
+Training: valid reference-target chronology,True
+Training: unique target inspection identifiers,True
+Validation: valid reference-target chronology,True
+Validation: unique target inspection identifiers,True
+Test: valid reference-target chronology,True
+Test: unique target inspection identifiers,True
+Training outcomes precede validation references,True
+Validation outcomes precede test references,True
+Training outcomes precede test references,True
+Training and validation targets are disjoint,True
+Training and test targets are disjoint,True
+Validation and test targets are disjoint,True
+Excluded targets are disjoint from retained targets,True
+All original target identifiers are accounted for,True
+Partition observation counts reconcile,True
+Training: feature and target lengths align,True
+Training: feature and target indices align,True
+Training: approved feature ordering,True
+Training: no forbidden predictors,True
+Validation: feature and target lengths align,True
+Validation: feature and target indices align,True
+Validation: approved feature ordering,True
+Validation: no forbidden predictors,True
+Test: feature and target lengths align,True
+Test: feature and target indices align,True
+Test: approved feature ordering,True
+Test: no forbidden predictors,True
+Training: active predictor ordering,True
+Training: active predictors exclude future information,True
+Validation: active predictor ordering,True
+Validation: active predictors exclude future information,True
+Test: active predictor ordering,True
+Test: active predictors exclude future information,True
+Active predictors are a subset of approved historical features,True
+Original and excluded predictor counts reconcile,True

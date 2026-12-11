@@ -1,0 +1,16 @@
+metric,value
+Initial prediction candidates,56352.0
+Eligible modeling observations,44002.0
+Excluded prediction candidates,12350.0
+Candidate retention percentage,78.08418512208972
+Unique restaurants in modeling population,20860.0
+Historical candidate predictors,52.0
+Numerical predictors,49.0
+Categorical predictors,3.0
+Mean future inspection score,16.717535566565157
+Median future inspection score,12.0
+Favorable future inspection observations,28047.0
+Unfavorable future inspection observations,15955.0
+Unfavorable outcome percentage,36.259715467478756
+Classification score threshold,14.0
+Target validation checks passed,21.0

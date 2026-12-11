@@ -1,0 +1,4 @@
+feature,distinct_categories,missing_count,most_frequent_category,most_frequent_category_count
+historical_boro,5,0,Manhattan,11293
+historical_cuisine,89,0,American,5532
+historical_latest_inspection_type,21,0,Cycle Inspection / Initial Inspection,18540

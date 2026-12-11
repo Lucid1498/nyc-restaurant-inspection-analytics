@@ -1,0 +1,11 @@
+configuration,validation_check,passed
+Linear,Training observation count preserved,True
+Linear,Validation observation count preserved,True
+Linear,Training and validation dimensions match,True
+Linear,Training matrix contains finite values,True
+Linear,Validation matrix contains finite values,True
+Tree,Training observation count preserved,True
+Tree,Validation observation count preserved,True
+Tree,Training and validation dimensions match,True
+Tree,Training matrix contains finite values,True
+Tree,Validation matrix contains finite values,True

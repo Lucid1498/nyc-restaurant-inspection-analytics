@@ -1,0 +1,66 @@
+column,role,predictor_type,data_type,used_as_predictor,description
+camis,Identifier / prediction reference,,object,False,Observation identification or historical prediction timing.
+reference_date,Identifier / prediction reference,,datetime64[us],False,Observation identification or historical prediction timing.
+historical_inspection_dates,Predictor,Numerical,int64,True,Number of observed inspection dates through the reference date.
+historical_inspection_count,Predictor,Numerical,int64,True,Number of observed inspection events through the reference date.
+historical_coverage_days,Predictor,Numerical,int64,True,Days between first observed inspection and reference date.
+days_since_previous_inspection,Predictor,Numerical,float64,True,Days between the latest two observed inspection dates.
+historical_mean_inspection_gap_days,Predictor,Numerical,float64,True,Mean gap between observed historical inspection dates.
+historical_events_per_inspection_day,Predictor,Numerical,float64,True,Mean inspection events per observed historical inspection date.
+reference_month,Predictor,Numerical,int32,True,Calendar month of the historical reference date.
+reference_quarter,Predictor,Numerical,int32,True,Calendar quarter of the historical reference date.
+reference_weekday,Predictor,Numerical,int32,True,Weekday of the historical reference date.
+historical_scored_inspection_count,Predictor,Numerical,int64,True,Number of historical inspection events with usable scores.
+historical_scored_days,Predictor,Numerical,int64,True,Number of historical inspection dates with usable scores.
+historical_score_availability,Predictor,Numerical,float64,True,Fraction of historical inspection events with usable scores.
+historical_latest_score,Predictor,Numerical,float64,True,Mean score from the most recent scored inspection date.
+days_since_latest_score,Predictor,Numerical,float64,True,Days since the most recent scored inspection date.
+historical_mean_score,Predictor,Numerical,float64,True,Mean of historical inspection-day mean scores.
+historical_median_score,Predictor,Numerical,float64,True,Median of historical inspection-day mean scores.
+historical_min_score,Predictor,Numerical,float64,True,Minimum historical inspection-day mean score.
+historical_max_score,Predictor,Numerical,float64,True,Maximum historical inspection-day mean score.
+historical_score_std,Predictor,Numerical,float64,True,Sample standard deviation of historical inspection-day mean scores.
+historical_score_range,Predictor,Numerical,float64,True,Difference between maximum and minimum historical day mean scores.
+recent_mean_score,Predictor,Numerical,float64,True,Mean score across up to three most recent scored inspection days.
+recent_score_std,Predictor,Numerical,float64,True,Sample standard deviation across up to three recent scored days.
+historical_previous_score,Predictor,Numerical,float64,True,Mean score from the second most recent scored inspection day.
+historical_latest_score_change,Predictor,Numerical,float64,True,Difference between the two most recent available day mean scores.
+historical_total_violations,Predictor,Numerical,int64,True,Cumulative documented historical violation records.
+historical_total_critical_violations,Predictor,Numerical,int64[pyarrow],True,Cumulative documented critical violation records.
+historical_total_noncritical_violations,Predictor,Numerical,int64[pyarrow],True,Cumulative documented non-critical violation records.
+historical_total_unknown_criticality,Predictor,Numerical,int64[pyarrow],True,Cumulative violations with unknown criticality.
+historical_inspections_with_critical,Predictor,Numerical,int64[pyarrow],True,Historical inspection events containing documented critical violations.
+historical_inspections_with_violations,Predictor,Numerical,int64,True,Historical inspection events containing documented violations.
+historical_mean_violations,Predictor,Numerical,float64,True,Mean documented violation records per historical inspection event.
+historical_mean_critical_violations,Predictor,Numerical,double[pyarrow],True,Mean documented critical violation records per historical inspection.
+historical_critical_inspection_rate,Predictor,Numerical,double[pyarrow],True,Fraction of historical inspections with documented critical violations.
+historical_documented_violation_rate,Predictor,Numerical,float64,True,Fraction of historical inspections with documented violations.
+historical_critical_violation_share,Predictor,Numerical,double[pyarrow],True,Fraction of historical documented violation records classified as critical.
+latest_day_mean_violations,Predictor,Numerical,float64,True,Mean documented violation records per event on the reference date.
+latest_day_mean_critical_violations,Predictor,Numerical,double[pyarrow],True,Mean documented critical violations per event on the reference date.
+latest_day_has_critical_violation,Predictor,Numerical,int64,True,Indicator of documented critical violations on the reference date.
+recent_mean_violations,Predictor,Numerical,float64,True,Mean violation records per event across up to three recent inspection days.
+recent_mean_critical_violations,Predictor,Numerical,float64,True,Mean critical violation records per event across recent inspection days.
+recent_critical_inspection_rate,Predictor,Numerical,float64,True,Fraction of recent inspection events with documented critical violations.
+recent_vs_historical_violation_change,Predictor,Numerical,float64,True,Recent mean violations minus cumulative historical mean violations.
+historical_unique_violation_codes,Predictor,Numerical,int64,True,Number of distinct violation codes documented historically.
+historical_recurring_violation_codes,Predictor,Numerical,int64,True,Historical violation codes observed on at least two distinct dates.
+latest_day_unique_violation_codes,Predictor,Numerical,int64,True,Distinct documented violation codes on the reference date.
+latest_day_repeated_violation_codes,Predictor,Numerical,int64,True,Reference-date violation codes previously documented for the establishment.
+historical_recurring_code_share,Predictor,Numerical,float64,True,Fraction of distinct historical violation codes documented repeatedly.
+latest_day_repeated_code_share,Predictor,Numerical,float64,True,Fraction of reference-date codes previously documented.
+historical_boro,Predictor,Categorical,string,True,Most recent available historical borough assignment.
+historical_cuisine,Predictor,Categorical,string,True,Most recent available historical cuisine category.
+historical_latest_inspection_type,Predictor,Categorical,string,True,Inspection type or mixed-type indicator on the reference date.
+latest_day_inspection_count,Predictor,Numerical,int64,True,Number of reconstructed inspection events on the reference date.
+target_inspection_date,Outcome audit attribute,,datetime64[us],False,Future inspection information retained for auditing or evaluation only.
+target_daily_inspection_count,Outcome audit attribute,,float64,False,Future inspection information retained for auditing or evaluation only.
+target_inspection_type,Outcome audit attribute,,string,False,Future inspection information retained for auditing or evaluation only.
+target_inspection_id,Outcome audit attribute,,str,False,Future inspection information retained for auditing or evaluation only.
+target_score,Regression target,,float64,False,Numerical score of the subsequent eligible inspection.
+target_recorded_grade,Outcome audit attribute,,string,False,Future inspection information retained for auditing or evaluation only.
+target_days_until_inspection,Outcome audit attribute,,float64,False,Future inspection information retained for auditing or evaluation only.
+target_unfavorable,Classification target,,int8,False,Binary indicator of a subsequent inspection score of 14 or more.
+target_risk_label,Outcome audit attribute,,str,False,Future inspection information retained for auditing or evaluation only.
+target_score_severity,Outcome audit attribute,,category,False,Future inspection information retained for auditing or evaluation only.
+target_year,Outcome audit attribute,,int32,False,Future inspection information retained for auditing or evaluation only.

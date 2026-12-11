@@ -1,0 +1,22 @@
+validation_check,passed
+Unique restaurant-reference-date observations,True
+Unique target inspection identifiers,True
+Target dates strictly follow reference dates,True
+All target dates contain one inspection event,True
+All target inspection types are eligible,True
+Regression target is complete,True
+Regression target is finite and nonnegative,True
+Classification target contains both binary classes,True
+Classification target matches score threshold,True
+Eligible and excluded candidates reconcile,True
+All target inspections match reconstructed source events,True
+Target restaurant identifiers match source events,True
+Target inspection dates match source events,True
+Target inspection types match source events,True
+Target scores match reconstructed source scores,True
+All approved predictors exist in the modeling dataset,True
+Predictor allowlist excludes identifiers and outcome attributes,True
+Predictor allowlist contains no target-prefixed attributes,True
+Numerical predictors contain no infinite values,True
+Regression and classification targets share the same population,True
+Descriptive target severity is complete,True

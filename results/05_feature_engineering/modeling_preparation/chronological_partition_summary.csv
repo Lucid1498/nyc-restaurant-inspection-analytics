@@ -1,0 +1,4 @@
+partition,observation_count,unique_restaurants,earliest_reference_date,latest_reference_date,earliest_target_date,latest_target_date,share_of_original_population_pct,share_of_retained_population_pct
+Training,30784,17539,2015-09-24,2024-12-30,2015-10-14,2025-01-14,69.96045634289351,95.56390277217272
+Validation,632,626,2025-01-15,2025-06-07,2025-02-05,2025-06-11,1.4362983500749964,1.9619408313413838
+Test,797,780,2025-06-12,2025-10-18,2025-06-20,2025-10-21,1.8112813053952095,2.474156396485891
