@@ -1,0 +1,21 @@
+feature,importance_mean,importance_std,importance_min,importance_max,feature_group,task,model,importance_rank
+historical_cuisine,0.3409863953750619,0.05888904398655712,0.2636204930259751,0.4252274260429072,Historical categorical characteristics,Regression,Histogram Gradient Boosting - Tuned 1,1
+historical_latest_inspection_type,0.14124627314544042,0.02969255010695244,0.09325151669690257,0.1740278153861592,Historical categorical characteristics,Regression,Histogram Gradient Boosting - Tuned 1,2
+historical_total_critical_violations,0.1348162871417415,0.020455992045867767,0.0999638684637354,0.1560201299540207,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,3
+historical_coverage_days,0.13147583374596117,0.04334384531546864,0.07687572575648716,0.19415488205812004,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,4
+historical_previous_score,0.12767787655549334,0.02323686335668087,0.09805275179042994,0.16382197944118104,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,5
+historical_mean_critical_violations,0.10608803748885406,0.005989373322498925,0.09842538432696912,0.11574357185970285,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,6
+historical_mean_violations,0.0832896781406923,0.019002830423837602,0.05971481667868872,0.11640059046331608,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,7
+historical_mean_inspection_gap_days,0.08076443747096569,0.015910139602431816,0.05564441399515019,0.10339765288667557,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,8
+recent_mean_score,0.04036572264856701,0.02622776971547496,0.01501844770734806,0.08316977481866061,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,9
+historical_min_score,0.028492156587935823,0.011721296843534583,0.011918074442462512,0.04585844070235012,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,10
+historical_previous_score,0.016199650030326508,0.00439498174742835,0.009304660960435585,0.021830487133076337,Historical scores,Classification,Random Forest,1
+recent_mean_violations,0.011679661256732832,0.0029144275495305468,0.00644723169943473,0.015315900600942012,Historical violations,Classification,Random Forest,2
+historical_mean_violations,0.010665185981080062,0.002478941515806346,0.007657668504828186,0.013454198473282442,Historical violations,Classification,Random Forest,3
+historical_mean_critical_violations,0.010101153876082125,0.002466882103737147,0.007264617377686355,0.014489230320416269,Historical violations,Classification,Random Forest,4
+historical_total_critical_violations,0.009678538112521617,0.002465494080603107,0.006599359763605039,0.013534498259149763,Historical violations,Classification,Random Forest,5
+historical_mean_score,0.008840075119890711,0.002183749218567241,0.005191486608875695,0.012030147840371042,Historical scores,Classification,Random Forest,6
+recent_mean_score,0.0084885531935029,0.0025696796385138907,0.005116389665548837,0.012197584716668763,Historical scores,Classification,Random Forest,7
+historical_score_std,0.008345318836310778,0.0009499935348453686,0.006906579425663417,0.009737982257066236,Historical scores,Classification,Random Forest,8
+historical_unique_violation_codes,0.007977670130207382,0.0011001938834903288,0.005932669947986469,0.009071081590165564,Historical violation recurrence,Classification,Random Forest,9
+historical_mean_inspection_gap_days,0.0074524608235351005,0.0037038378424521044,0.0018860408587989541,0.013493797206122982,Historical inspection activity,Classification,Random Forest,10

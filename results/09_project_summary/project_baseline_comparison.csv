@@ -1,0 +1,5 @@
+selected_model,reference_baseline,baseline_MAE,selected_MAE,absolute_MAE_improvement,relative_MAE_improvement_pct,task,baseline_F1,selected_F1,absolute_F1_improvement,absolute_balanced_accuracy_improvement,absolute_average_precision_improvement
+Histogram Gradient Boosting - Tuned 1,Median Baseline,10.140526976160603,9.240248867900577,0.9002781082600251,8.878020938916604,Regression,,,,,
+Histogram Gradient Boosting - Tuned 1,Historical Score Baseline,18.986198243412797,9.240248867900577,9.74594937551222,51.3317582096434,Regression,,,,,
+Random Forest,Majority Class Baseline,,,,,Classification,0.0,0.6259541984732825,0.6259541984732825,0.11364934137953409,0.25821858210569515
+Random Forest,Historical Score Baseline,,,,,Classification,0.5708920187793427,0.6259541984732825,0.05506217969393978,0.11449938355719935,0.25863059923755455
