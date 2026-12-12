@@ -1,0 +1,4 @@
+target_score_severity,observations,actual_unfavorable_count,predicted_unfavorable_count,predicted_unfavorable_rate,correct_classification_rate,predicted_unfavorable_pct
+A-range score,467,0,300,0.6423982869379015,0.3576017130620985,64.23982869379014
+B-range score,174,174,146,0.8390804597701149,0.8390804597701149,83.9080459770115
+C-range score,156,156,141,0.9038461538461539,0.9038461538461539,90.38461538461539

@@ -1,0 +1,3 @@
+selected_model,reference_baseline,baseline_F1,selected_F1,absolute_F1_improvement,absolute_balanced_accuracy_improvement,absolute_average_precision_improvement
+Random Forest,Majority Class Baseline,0.0,0.6259541984732825,0.6259541984732825,0.11364934137953409,0.25821858210569515
+Random Forest,Historical Score Baseline,0.5708920187793427,0.6259541984732825,0.05506217969393978,0.11449938355719935,0.25863059923755455
