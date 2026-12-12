@@ -1,0 +1,11 @@
+metric,value
+Test observations,797.0
+Mean residual,2.7755892661985864
+Median residual,-1.385070630588114
+Mean absolute error,9.240248867900577
+Median absolute error,5.926135286840074
+90th percentile absolute error,19.870920826410718
+Predictions within 5 inspection points (%),42.4090338770389
+Predictions within 10 inspection points (%),72.89836888331243
+Underpredicted observations (%),42.534504391468005
+Overpredicted observations (%),57.46549560853199
