@@ -1,0 +1,3 @@
+task,model,metric,reference_performance,observations
+Regression,Histogram Gradient Boosting - Tuned 1,MAE,9.240248867900576,797
+Classification,Random Forest,F1,0.6259541984732825,797

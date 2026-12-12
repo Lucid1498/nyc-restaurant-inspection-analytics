@@ -1,0 +1,182 @@
+task,model,transformed_feature,interpretation_type,native_value,absolute_value,native_rank
+Classification,Random Forest,numeric__historical_previous_score,Impurity-based importance,0.10702282721505493,0.10702282721505493,1
+Classification,Random Forest,numeric__historical_coverage_days,Impurity-based importance,0.050378527323753614,0.050378527323753614,2
+Classification,Random Forest,numeric__days_since_previous_inspection,Impurity-based importance,0.04207324872707401,0.04207324872707401,3
+Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Initial Inspection,Impurity-based importance,0.04174801710359546,0.04174801710359546,4
+Classification,Random Forest,numeric__historical_mean_violations,Impurity-based importance,0.041514413457393574,0.041514413457393574,5
+Classification,Random Forest,numeric__historical_mean_inspection_gap_days,Impurity-based importance,0.04073193171861377,0.04073193171861377,6
+Classification,Random Forest,numeric__historical_mean_score,Impurity-based importance,0.031851851332795646,0.031851851332795646,7
+Classification,Random Forest,numeric__reference_month,Impurity-based importance,0.031107330746640318,0.031107330746640318,8
+Classification,Random Forest,numeric__historical_critical_violation_share,Impurity-based importance,0.02757038414987144,0.02757038414987144,9
+Classification,Random Forest,numeric__historical_median_score,Impurity-based importance,0.027083734876581778,0.027083734876581778,10
+Classification,Random Forest,numeric__recent_mean_score,Impurity-based importance,0.027021934414876565,0.027021934414876565,11
+Classification,Random Forest,numeric__historical_mean_critical_violations,Impurity-based importance,0.027000244561622033,0.027000244561622033,12
+Classification,Random Forest,numeric__historical_min_score,Impurity-based importance,0.024975139967903553,0.024975139967903553,13
+Classification,Random Forest,numeric__reference_weekday,Impurity-based importance,0.024315366491337167,0.024315366491337167,14
+Classification,Random Forest,numeric__historical_latest_score,Impurity-based importance,0.024083822827326292,0.024083822827326292,15
+Classification,Random Forest,numeric__historical_total_critical_violations,Impurity-based importance,0.023537552925960204,0.023537552925960204,16
+Classification,Random Forest,numeric__historical_max_score,Impurity-based importance,0.02336707518451924,0.02336707518451924,17
+Classification,Random Forest,numeric__recent_mean_violations,Impurity-based importance,0.022169635347962107,0.022169635347962107,18
+Classification,Random Forest,numeric__historical_recurring_code_share,Impurity-based importance,0.020100649128486556,0.020100649128486556,19
+Classification,Random Forest,numeric__recent_score_std,Impurity-based importance,0.01932699089214087,0.01932699089214087,20
+Classification,Random Forest,numeric__historical_latest_score_change,Impurity-based importance,0.017643019208846367,0.017643019208846367,21
+Classification,Random Forest,numeric__historical_score_std,Impurity-based importance,0.017436106461666715,0.017436106461666715,22
+Classification,Random Forest,numeric__recent_mean_critical_violations,Impurity-based importance,0.01576507049625583,0.01576507049625583,23
+Classification,Random Forest,numeric__historical_score_range,Impurity-based importance,0.014870384176377913,0.014870384176377913,24
+Classification,Random Forest,numeric__historical_unique_violation_codes,Impurity-based importance,0.013844889706867933,0.013844889706867933,25
+Classification,Random Forest,numeric__historical_total_violations,Impurity-based importance,0.013069059132442648,0.013069059132442648,26
+Classification,Random Forest,numeric__historical_total_noncritical_violations,Impurity-based importance,0.01252420250694646,0.01252420250694646,27
+Classification,Random Forest,numeric__latest_day_repeated_code_share,Impurity-based importance,0.01231295151984694,0.01231295151984694,28
+Classification,Random Forest,categorical__historical_cuisine_Chinese,Impurity-based importance,0.011505385752418265,0.011505385752418265,29
+Classification,Random Forest,categorical__historical_cuisine_Donuts,Impurity-based importance,0.010885977971592806,0.010885977971592806,30
+Classification,Random Forest,numeric__latest_day_unique_violation_codes,Impurity-based importance,0.009534746383702067,0.009534746383702067,31
+Classification,Random Forest,numeric__reference_quarter,Impurity-based importance,0.009511679708085984,0.009511679708085984,32
+Classification,Random Forest,numeric__latest_day_mean_violations,Impurity-based importance,0.009321370077855901,0.009321370077855901,33
+Classification,Random Forest,numeric__latest_day_mean_critical_violations,Impurity-based importance,0.009010151269124848,0.009010151269124848,34
+Classification,Random Forest,categorical__historical_boro_Manhattan,Impurity-based importance,0.008895198188809591,0.008895198188809591,35
+Classification,Random Forest,categorical__historical_cuisine_Coffee/Tea,Impurity-based importance,0.008471082800619074,0.008471082800619074,36
+Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Re-inspection,Impurity-based importance,0.006936184270687218,0.006936184270687218,37
+Classification,Random Forest,categorical__historical_boro_Brooklyn,Impurity-based importance,0.006396987621246811,0.006396987621246811,38
+Classification,Random Forest,categorical__historical_cuisine_American,Impurity-based importance,0.006321123560816041,0.006321123560816041,39
+Classification,Random Forest,numeric__historical_critical_inspection_rate,Impurity-based importance,0.0060244915806190995,0.0060244915806190995,40
+Classification,Random Forest,categorical__historical_boro_Queens,Impurity-based importance,0.005772020934232541,0.005772020934232541,41
+Classification,Random Forest,numeric__recent_vs_historical_violation_change,Impurity-based importance,0.005658292105979168,0.005658292105979168,42
+Classification,Random Forest,numeric__historical_recurring_violation_codes,Impurity-based importance,0.0055590420720447765,0.0055590420720447765,43
+Classification,Random Forest,numeric__latest_day_repeated_violation_codes,Impurity-based importance,0.005400196506967175,0.005400196506967175,44
+Classification,Random Forest,categorical__historical_boro_Bronx,Impurity-based importance,0.004701345518588957,0.004701345518588957,45
+Classification,Random Forest,numeric__historical_score_availability,Impurity-based importance,0.004518377488869434,0.004518377488869434,46
+Classification,Random Forest,numeric__recent_critical_inspection_rate,Impurity-based importance,0.004449463961087854,0.004449463961087854,47
+Classification,Random Forest,categorical__historical_cuisine_Indian,Impurity-based importance,0.004409100678417148,0.004409100678417148,48
+Classification,Random Forest,categorical__historical_cuisine_Latin American,Impurity-based importance,0.004076730242417744,0.004076730242417744,49
+Classification,Random Forest,categorical__historical_cuisine_Caribbean,Impurity-based importance,0.0040394354581294355,0.0040394354581294355,50
+Classification,Random Forest,numeric__historical_events_per_inspection_day,Impurity-based importance,0.003751052327281667,0.003751052327281667,51
+Classification,Random Forest,categorical__historical_cuisine_Thai,Impurity-based importance,0.0028289017065251973,0.0028289017065251973,52
+Classification,Random Forest,categorical__historical_cuisine_Asian/Asian Fusion,Impurity-based importance,0.0026161921036540942,0.0026161921036540942,53
+Classification,Random Forest,categorical__historical_cuisine_Hamburgers,Impurity-based importance,0.002613393562260232,0.002613393562260232,54
+Classification,Random Forest,categorical__historical_cuisine_Pizza,Impurity-based importance,0.0023477364644239897,0.0023477364644239897,55
+Classification,Random Forest,numeric__historical_inspections_with_critical,Impurity-based importance,0.002238057326660819,0.002238057326660819,56
+Classification,Random Forest,categorical__historical_cuisine_Mexican,Impurity-based importance,0.002207761566578044,0.002207761566578044,57
+Classification,Random Forest,numeric__historical_documented_violation_rate,Impurity-based importance,0.002197978764036532,0.002197978764036532,58
+Classification,Random Forest,numeric__historical_inspections_with_violations,Impurity-based importance,0.0021746483014522832,0.0021746483014522832,59
+Classification,Random Forest,categorical__historical_boro_Staten Island,Impurity-based importance,0.0018982109445913186,0.0018982109445913186,60
+Classification,Random Forest,categorical__historical_cuisine_Japanese,Impurity-based importance,0.0018212705326509449,0.0018212705326509449,61
+Classification,Random Forest,categorical__historical_cuisine_Italian,Impurity-based importance,0.0018146818490553617,0.0018146818490553617,62
+Classification,Random Forest,categorical__historical_cuisine_Bakery Products/Desserts,Impurity-based importance,0.001748103107733366,0.001748103107733366,63
+Classification,Random Forest,numeric__historical_inspection_count,Impurity-based importance,0.0016831397571980993,0.0016831397571980993,64
+Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Initial Inspection,Impurity-based importance,0.0016137914595729201,0.0016137914595729201,65
+Classification,Random Forest,numeric__days_since_latest_score,Impurity-based importance,0.0013011179913811706,0.0013011179913811706,66
+Classification,Random Forest,categorical__historical_cuisine_Spanish,Impurity-based importance,0.001128817572342944,0.001128817572342944,67
+Classification,Random Forest,numeric__historical_scored_days,Impurity-based importance,0.000999729701957178,0.000999729701957178,68
+Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Re-inspection,Impurity-based importance,0.00099714443324983,0.00099714443324983,69
+Classification,Random Forest,numeric__historical_inspection_dates,Impurity-based importance,0.0008886658073929635,0.0008886658073929635,70
+Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Initial Inspection,Impurity-based importance,0.0008572483692566242,0.0008572483692566242,71
+Classification,Random Forest,categorical__historical_cuisine_Sandwiches,Impurity-based importance,0.0008397017082365883,0.0008397017082365883,72
+Classification,Random Forest,numeric__latest_day_has_critical_violation,Impurity-based importance,0.0007916385953226869,0.0007916385953226869,73
+Classification,Random Forest,numeric__latest_day_inspection_count,Impurity-based importance,0.0007830772227744053,0.0007830772227744053,74
+Classification,Random Forest,categorical__historical_cuisine_Chicken,Impurity-based importance,0.0007328880861030782,0.0007328880861030782,75
+Classification,Random Forest,numeric__historical_scored_inspection_count,Impurity-based importance,0.0007312946695835592,0.0007312946695835592,76
+Classification,Random Forest,categorical__historical_cuisine_Southeast Asian,Impurity-based importance,0.0007241918646776898,0.0007241918646776898,77
+Classification,Random Forest,numeric__historical_total_unknown_criticality,Impurity-based importance,0.0006904893086103998,0.0006904893086103998,78
+Classification,Random Forest,categorical__historical_cuisine_Tex-Mex,Impurity-based importance,0.0006779442412458163,0.0006779442412458163,79
+Classification,Random Forest,categorical__historical_cuisine_French,Impurity-based importance,0.0006091033069290564,0.0006091033069290564,80
+Classification,Random Forest,categorical__historical_cuisine_Bagels/Pretzels,Impurity-based importance,0.0005984396427370204,0.0005984396427370204,81
+Classification,Random Forest,categorical__historical_cuisine_Jewish/Kosher,Impurity-based importance,0.0005844615746690664,0.0005844615746690664,82
+Classification,Random Forest,categorical__historical_cuisine_Mediterranean,Impurity-based importance,0.0004778663093050897,0.0004778663093050897,83
+Classification,Random Forest,categorical__historical_cuisine_Korean,Impurity-based importance,0.00047393497232094383,0.00047393497232094383,84
+Classification,Random Forest,categorical__historical_latest_inspection_type_Multiple inspection types,Impurity-based importance,0.0004546488903322915,0.0004546488903322915,85
+Classification,Random Forest,categorical__historical_cuisine_Seafood,Impurity-based importance,0.0004250604280426126,0.0004250604280426126,86
+Classification,Random Forest,categorical__historical_cuisine_Peruvian,Impurity-based importance,0.0003800130421495034,0.0003800130421495034,87
+Classification,Random Forest,categorical__historical_cuisine_Greek,Impurity-based importance,0.00032990123676161055,0.00032990123676161055,88
+Classification,Random Forest,categorical__historical_cuisine_Frozen Desserts,Impurity-based importance,0.0003270008566531412,0.0003270008566531412,89
+Classification,Random Forest,"categorical__historical_cuisine_Juice, Smoothies, Fruit Salads",Impurity-based importance,0.0003202853396927561,0.0003202853396927561,90
+Classification,Random Forest,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Initial Inspection,Impurity-based importance,0.000301207411755368,0.000301207411755368,91
+Classification,Random Forest,categorical__historical_cuisine_Irish,Impurity-based importance,0.00028023619378867695,0.00028023619378867695,92
+Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Reopening Inspection,Impurity-based importance,0.0002561291665885034,0.0002561291665885034,93
+Classification,Random Forest,categorical__historical_cuisine_Middle Eastern,Impurity-based importance,0.00019997214307079854,0.00019997214307079854,94
+Classification,Random Forest,categorical__historical_cuisine_Salads,Impurity-based importance,0.00019350947747164284,0.00019350947747164284,95
+Classification,Random Forest,numeric__missingindicator_latest_day_repeated_code_share,Impurity-based importance,0.00019200205315936464,0.00019200205315936464,96
+Classification,Random Forest,categorical__historical_latest_inspection_type_Inter-Agency Task Force / Initial Inspection,Impurity-based importance,0.00016765407349603257,0.00016765407349603257,97
+Classification,Random Forest,categorical__historical_cuisine_African,Impurity-based importance,0.0001483918499212982,0.0001483918499212982,98
+Classification,Random Forest,categorical__historical_cuisine_Steakhouse,Impurity-based importance,0.0001406359548248197,0.0001406359548248197,99
+Classification,Random Forest,categorical__historical_cuisine_Fusion,Impurity-based importance,0.0001322404162258062,0.0001322404162258062,100
+Classification,Random Forest,categorical__historical_cuisine_Bottled Beverages,Impurity-based importance,0.00012934859755930658,0.00012934859755930658,101
+Classification,Random Forest,categorical__historical_cuisine_Eastern European,Impurity-based importance,0.00012905551951884962,0.00012905551951884962,102
+Classification,Random Forest,categorical__historical_cuisine_Other,Impurity-based importance,0.0001264251643820499,0.0001264251643820499,103
+Classification,Random Forest,categorical__historical_cuisine_Turkish,Impurity-based importance,0.00010969499101884069,0.00010969499101884069,104
+Classification,Random Forest,categorical__historical_cuisine_Sandwiches/Salads/Mixed Buffet,Impurity-based importance,0.00010299185871049681,0.00010299185871049681,105
+Classification,Random Forest,categorical__historical_cuisine_Filipino,Impurity-based importance,9.195370121202275e-05,9.195370121202275e-05,106
+Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Reopening Inspection,Impurity-based importance,8.670296142140756e-05,8.670296142140756e-05,107
+Classification,Random Forest,numeric__missingindicator_historical_latest_score_change,Impurity-based importance,8.603011184998082e-05,8.603011184998082e-05,108
+Classification,Random Forest,categorical__historical_cuisine_Vegetarian,Impurity-based importance,6.551297868867583e-05,6.551297868867583e-05,109
+Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Compliance Inspection,Impurity-based importance,6.412846032366694e-05,6.412846032366694e-05,110
+Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Compliance Inspection,Impurity-based importance,5.965665672404809e-05,5.965665672404809e-05,111
+Classification,Random Forest,numeric__missingindicator_recent_score_std,Impurity-based importance,5.223632562116332e-05,5.223632562116332e-05,112
+Classification,Random Forest,categorical__historical_cuisine_Pakistani,Impurity-based importance,4.9422581529211465e-05,4.9422581529211465e-05,113
+Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Re-inspection,Impurity-based importance,4.258807082056132e-05,4.258807082056132e-05,114
+Classification,Random Forest,categorical__historical_cuisine_Bangladeshi,Impurity-based importance,3.766762443147749e-05,3.766762443147749e-05,115
+Classification,Random Forest,numeric__missingindicator_historical_mean_inspection_gap_days,Impurity-based importance,3.2915169552197924e-05,3.2915169552197924e-05,116
+Classification,Random Forest,categorical__historical_cuisine_English,Impurity-based importance,3.0459468713860348e-05,3.0459468713860348e-05,117
+Classification,Random Forest,categorical__historical_cuisine_Continental,Impurity-based importance,1.9654820769718072e-05,1.9654820769718072e-05,118
+Classification,Random Forest,numeric__missingindicator_historical_score_std,Impurity-based importance,1.880448923804077e-05,1.880448923804077e-05,119
+Classification,Random Forest,categorical__historical_cuisine_Chinese/Japanese,Impurity-based importance,1.7584461241931716e-05,1.7584461241931716e-05,120
+Classification,Random Forest,numeric__missingindicator_historical_max_score,Impurity-based importance,1.7158074840061368e-05,1.7158074840061368e-05,121
+Classification,Random Forest,numeric__missingindicator_days_since_previous_inspection,Impurity-based importance,1.6941578766638103e-05,1.6941578766638103e-05,122
+Classification,Random Forest,categorical__historical_cuisine_German,Impurity-based importance,1.4186168622600213e-05,1.4186168622600213e-05,123
+Classification,Random Forest,categorical__historical_cuisine_Chinese/Cuban,Impurity-based importance,1.3142827487360184e-05,1.3142827487360184e-05,124
+Classification,Random Forest,categorical__historical_cuisine_New American,Impurity-based importance,1.167437757295008e-05,1.167437757295008e-05,125
+Classification,Random Forest,numeric__missingindicator_historical_min_score,Impurity-based importance,1.0426372649952459e-05,1.0426372649952459e-05,126
+Classification,Random Forest,numeric__missingindicator_historical_score_range,Impurity-based importance,9.450403465287282e-06,9.450403465287282e-06,127
+Classification,Random Forest,numeric__missingindicator_historical_previous_score,Impurity-based importance,7.94343358247241e-06,7.94343358247241e-06,128
+Classification,Random Forest,numeric__missingindicator_historical_mean_score,Impurity-based importance,5.30906473705134e-06,5.30906473705134e-06,129
+Classification,Random Forest,numeric__missingindicator_recent_mean_score,Impurity-based importance,4.624244171155169e-06,4.624244171155169e-06,130
+Classification,Random Forest,numeric__missingindicator_historical_latest_score,Impurity-based importance,0.0,0.0,131
+Classification,Random Forest,numeric__missingindicator_days_since_latest_score,Impurity-based importance,0.0,0.0,132
+Classification,Random Forest,categorical__historical_cuisine_Fruits/Vegetables,Impurity-based importance,0.0,0.0,133
+Classification,Random Forest,numeric__missingindicator_historical_critical_violation_share,Impurity-based importance,0.0,0.0,134
+Classification,Random Forest,categorical__historical_cuisine_Australian,Impurity-based importance,0.0,0.0,135
+Classification,Random Forest,categorical__historical_cuisine_Afghan,Impurity-based importance,0.0,0.0,136
+Classification,Random Forest,categorical__historical_cuisine_Armenian,Impurity-based importance,0.0,0.0,137
+Classification,Random Forest,categorical__historical_cuisine_Barbecue,Impurity-based importance,0.0,0.0,138
+Classification,Random Forest,categorical__historical_cuisine_Basque,Impurity-based importance,0.0,0.0,139
+Classification,Random Forest,numeric__missingindicator_historical_median_score,Impurity-based importance,0.0,0.0,140
+Classification,Random Forest,numeric__missingindicator_historical_recurring_code_share,Impurity-based importance,0.0,0.0,141
+Classification,Random Forest,categorical__historical_cuisine_Czech,Impurity-based importance,0.0,0.0,142
+Classification,Random Forest,categorical__historical_cuisine_Creole/Cajun,Impurity-based importance,0.0,0.0,143
+Classification,Random Forest,categorical__historical_cuisine_Californian,Impurity-based importance,0.0,0.0,144
+Classification,Random Forest,categorical__historical_cuisine_Chilean,Impurity-based importance,0.0,0.0,145
+Classification,Random Forest,categorical__historical_cuisine_Creole,Impurity-based importance,0.0,0.0,146
+Classification,Random Forest,categorical__historical_cuisine_Egyptian,Impurity-based importance,0.0,0.0,147
+Classification,Random Forest,categorical__historical_cuisine_Brazilian,Impurity-based importance,0.0,0.0,148
+Classification,Random Forest,categorical__historical_cuisine_Cajun,Impurity-based importance,0.0,0.0,149
+Classification,Random Forest,categorical__historical_cuisine_Iranian,Impurity-based importance,0.0,0.0,150
+Classification,Random Forest,categorical__historical_cuisine_Indonesian,Impurity-based importance,0.0,0.0,151
+Classification,Random Forest,categorical__historical_cuisine_Hotdogs/Pretzels,Impurity-based importance,0.0,0.0,152
+Classification,Random Forest,categorical__historical_cuisine_Hotdogs,Impurity-based importance,0.0,0.0,153
+Classification,Random Forest,categorical__historical_cuisine_Haute Cuisine,Impurity-based importance,0.0,0.0,154
+Classification,Random Forest,categorical__historical_cuisine_Hawaiian,Impurity-based importance,0.0,0.0,155
+Classification,Random Forest,categorical__historical_cuisine_Ethiopian,Impurity-based importance,0.0,0.0,156
+Classification,Random Forest,categorical__historical_cuisine_Pancakes/Waffles,Impurity-based importance,0.0,0.0,157
+Classification,Random Forest,categorical__historical_cuisine_Moroccan,Impurity-based importance,0.0,0.0,158
+Classification,Random Forest,categorical__historical_cuisine_New French,Impurity-based importance,0.0,0.0,159
+Classification,Random Forest,categorical__historical_cuisine_Not Listed/Not Applicable,Impurity-based importance,0.0,0.0,160
+Classification,Random Forest,categorical__historical_cuisine_Lebanese,Impurity-based importance,0.0,0.0,161
+Classification,Random Forest,categorical__historical_cuisine_Nuts/Confectionary,Impurity-based importance,0.0,0.0,162
+Classification,Random Forest,categorical__historical_cuisine_Polish,Impurity-based importance,0.0,0.0,163
+Classification,Random Forest,categorical__historical_cuisine_Polynesian,Impurity-based importance,0.0,0.0,164
+Classification,Random Forest,categorical__historical_cuisine_Portuguese,Impurity-based importance,0.0,0.0,165
+Classification,Random Forest,categorical__historical_cuisine_Soups,Impurity-based importance,0.0,0.0,166
+Classification,Random Forest,categorical__historical_cuisine_Soul Food,Impurity-based importance,0.0,0.0,167
+Classification,Random Forest,categorical__historical_cuisine_Scandinavian,Impurity-based importance,0.0,0.0,168
+Classification,Random Forest,categorical__historical_cuisine_Russian,Impurity-based importance,0.0,0.0,169
+Classification,Random Forest,categorical__historical_cuisine_Southwestern,Impurity-based importance,0.0,0.0,170
+Classification,Random Forest,categorical__historical_cuisine_Soups/Salads/Sandwiches,Impurity-based importance,0.0,0.0,171
+Classification,Random Forest,categorical__historical_cuisine_Tapas,Impurity-based importance,0.0,0.0,172
+Classification,Random Forest,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Compliance Inspection,Impurity-based importance,0.0,0.0,173
+Classification,Random Forest,categorical__historical_latest_inspection_type_Calorie Posting / Initial Inspection,Impurity-based importance,0.0,0.0,174
+Classification,Random Forest,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Re-inspection,Impurity-based importance,0.0,0.0,175
+Classification,Random Forest,categorical__historical_cuisine_Vegan,Impurity-based importance,0.0,0.0,176
+Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Second Compliance Inspection,Impurity-based importance,0.0,0.0,177
+Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Second Compliance Inspection,Impurity-based importance,0.0,0.0,178
+Classification,Random Forest,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Initial Inspection,Impurity-based importance,0.0,0.0,179
+Classification,Random Forest,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Limited Inspection,Impurity-based importance,0.0,0.0,180
+Classification,Random Forest,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Re-inspection,Impurity-based importance,0.0,0.0,181
