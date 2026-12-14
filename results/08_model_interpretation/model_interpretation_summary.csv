@@ -1,13 +1,13 @@
 metric,value
-Regression model interpreted,Histogram Gradient Boosting - Tuned 1
-Classification model interpreted,Random Forest
-Interpretation observations,797
+Regression model interpreted,Ridge Regression - Tuned 2
+Classification model interpreted,Logistic Regression - Tuned 1
+Interpretation observations,3000
 Historical predictors evaluated,52
 Historical feature groups evaluated,6
 Permutation repetitions,5
-Leading regression predictor,historical_cuisine
-Leading classification predictor,historical_previous_score
+Leading regression predictor,historical_inspection_dates
+Leading classification predictor,historical_inspection_dates
 Leading regression feature group,Historical violations
-Leading classification feature group,Historical violations
-Cross-model importance rank correlation,0.38886873329404714
-Shared positive-importance top-10 predictors,6
+Leading classification feature group,Historical categorical characteristics
+Cross-model importance rank correlation,0.5122305229455709
+Shared positive-importance top-10 predictors,7

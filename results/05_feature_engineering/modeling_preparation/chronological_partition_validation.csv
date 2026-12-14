@@ -1,19 +1,48 @@
 validation_check,passed
 Training: valid reference-target chronology,True
+Training: historical reference precedes or equals prediction date,True
+Training: prediction precedes target outcome,True
+Training: nonnegative historical information age,True
+Training: positive forecast horizon,True
+Training: inspection interval reconciliation,True
+Training: carried-forward indicator consistency,True
 Training: unique target inspection identifiers,True
 Validation: valid reference-target chronology,True
+Validation: historical reference precedes or equals prediction date,True
+Validation: prediction precedes target outcome,True
+Validation: nonnegative historical information age,True
+Validation: positive forecast horizon,True
+Validation: inspection interval reconciliation,True
+Validation: carried-forward indicator consistency,True
 Validation: unique target inspection identifiers,True
 Test: valid reference-target chronology,True
+Test: historical reference precedes or equals prediction date,True
+Test: prediction precedes target outcome,True
+Test: nonnegative historical information age,True
+Test: positive forecast horizon,True
+Test: inspection interval reconciliation,True
+Test: carried-forward indicator consistency,True
 Test: unique target inspection identifiers,True
-Training outcomes precede validation references,True
-Validation outcomes precede test references,True
-Training outcomes precede test references,True
+Training outcomes precede validation predictions,True
+Validation outcomes precede test predictions,True
+Training outcomes precede test predictions,True
+Training outcomes precede validation boundary,True
+Validation predictions occur at or after validation boundary,True
+Validation outcomes precede test boundary,True
+Test predictions occur at or after test boundary,True
+Training predictions originate at historical reference dates,True
 Training and validation targets are disjoint,True
 Training and test targets are disjoint,True
 Validation and test targets are disjoint,True
 Excluded targets are disjoint from retained targets,True
+Excluded target inspection identifiers are unique,True
 All original target identifiers are accounted for,True
 Partition observation counts reconcile,True
+Retained target identifiers reconcile with observation counts,True
+Excluded outcomes occur on their prediction dates,True
+Excluded outcomes occur on fixed evaluation boundaries,True
+Prediction timing metadata excluded from historical predictors,True
+Historical predictors do not contain forbidden attributes,True
 Training: feature and target lengths align,True
 Training: feature and target indices align,True
 Training: approved feature ordering,True

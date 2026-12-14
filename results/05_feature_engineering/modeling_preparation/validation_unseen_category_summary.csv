@@ -1,4 +1,4 @@
 feature,training_category_count,validation_category_count,unseen_validation_categories,validation_observations_with_unseen_category,unseen_validation_observation_pct
 historical_boro,5,5,0,0,0.0
-historical_cuisine,89,52,0,0,0.0
-historical_latest_inspection_type,21,13,0,0,0.0
+historical_cuisine,89,79,0,0,0.0
+historical_latest_inspection_type,21,20,1,1,0.01547029702970297

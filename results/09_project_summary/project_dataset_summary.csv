@@ -12,8 +12,19 @@ Inspections with documented critical violations (%),77.77330051621615
 Historical prediction candidates,56352.0
 Eligible modeling observations,44002.0
 Training observations,30784.0
-Validation observations,632.0
-Test observations,797.0
-Temporal boundary exclusions,11789.0
+Validation observations,6464.0
+Test observations,6559.0
+Retained modeling observations,43807.0
+Boundary-day exclusions,195.0
+Modeling population retention (%),99.55683832553066
 Original historical predictors,52.0
 Active modeling predictors,52.0
+Validation carried-forward observations,5832.0
+Test carried-forward observations,5762.0
+Test carried-forward predictions (%),87.84875743253545
+Median test historical information age (days),322.0
+90th percentile test historical information age (days),591.0
+Median realized test forecast horizon (days),62.0
+Test positive-class prevalence (%),41.27153529501448
+Regression reference baselines,3.0
+Classification reference baselines,4.0

@@ -1,0 +1,22 @@
+historical_inspection_type,positive_class_prevalence
+Administrative Miscellaneous / Compliance Inspection,0.75
+Administrative Miscellaneous / Initial Inspection,0.5358649789029536
+Administrative Miscellaneous / Re-inspection,0.6666666666666666
+Calorie Posting / Initial Inspection,0.5
+Cycle Inspection / Compliance Inspection,0.59375
+Cycle Inspection / Initial Inspection,0.2919093851132686
+Cycle Inspection / Re-inspection,0.47362657419237086
+Cycle Inspection / Reopening Inspection,0.5147058823529411
+Cycle Inspection / Second Compliance Inspection,0.6666666666666666
+Inter-Agency Task Force / Initial Inspection,0.3684210526315789
+Multiple inspection types,0.37543723280217645
+Pre-permit (Non-operational) / Initial Inspection,0.37320574162679426
+Pre-permit (Non-operational) / Re-inspection,0.2857142857142857
+Pre-permit (Operational) / Compliance Inspection,0.5625
+Pre-permit (Operational) / Initial Inspection,0.35866865375062096
+Pre-permit (Operational) / Re-inspection,0.5148110316649642
+Pre-permit (Operational) / Reopening Inspection,0.4857142857142857
+Pre-permit (Operational) / Second Compliance Inspection,0.6470588235294118
+Smoke-Free Air Act / Initial Inspection,0.5714285714285714
+Smoke-Free Air Act / Limited Inspection,0.0
+Smoke-Free Air Act / Re-inspection,0.5

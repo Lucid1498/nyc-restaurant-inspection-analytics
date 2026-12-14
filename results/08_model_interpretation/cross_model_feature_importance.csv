@@ -1,53 +1,53 @@
 feature,feature_group,regression_importance,regression_rank,classification_importance,classification_rank,mean_importance_rank,top_10_in_both_models
-historical_previous_score,Historical scores,0.12767787655549334,5,0.016199650030326508,1,3.0,True
-historical_total_critical_violations,Historical violations,0.1348162871417415,3,0.009678538112521617,5,4.0,True
-historical_mean_critical_violations,Historical violations,0.10608803748885406,6,0.010101153876082125,4,5.0,True
-historical_mean_violations,Historical violations,0.0832896781406923,7,0.010665185981080062,3,5.0,True
-historical_latest_inspection_type,Historical categorical characteristics,0.14124627314544042,2,0.00617439740832082,13,7.5,False
-recent_mean_score,Historical scores,0.04036572264856701,9,0.0084885531935029,7,8.0,True
-historical_mean_inspection_gap_days,Historical inspection activity,0.08076443747096569,8,0.0074524608235351005,10,9.0,True
-historical_mean_score,Historical scores,0.02595148009666417,13,0.008840075119890711,6,9.5,False
-historical_coverage_days,Historical inspection activity,0.13147583374596117,4,0.005571164591201083,17,10.5,False
-historical_median_score,Historical scores,0.02836063699662894,11,0.006477407381599298,11,11.0,False
-historical_cuisine,Historical categorical characteristics,0.3409863953750619,1,0.0012705167951319706,29,15.0,False
-historical_min_score,Historical scores,0.028492156587935823,10,0.00305862460399402,22,16.0,False
-latest_day_mean_critical_violations,Historical violations,0.01764641277625607,18,0.006086805121553862,14,16.0,False
-days_since_previous_inspection,Historical inspection activity,0.01760690437107577,19,0.005732340992996243,15,17.0,False
-historical_score_std,Historical scores,0.010005774041219695,26,0.008345318836310778,8,17.0,False
-historical_unique_violation_codes,Historical violation recurrence,0.009915125828584693,27,0.007977670130207382,9,18.0,False
-recent_score_std,Historical scores,0.018718327080044617,17,0.0020353477950387335,26,21.5,False
-historical_documented_violation_rate,Historical violations,0.02040363598728092,15,0.0015263032668092701,28,21.5,False
-recent_mean_violations,Historical violations,-0.0016464653825181586,42,0.011679661256732832,2,22.0,False
-historical_latest_score,Historical scores,0.015177844265987516,21,0.0029572014515630183,24,22.5,False
-historical_score_range,Historical scores,0.005583277149332488,31,0.00559366192071904,16,23.5,False
-recent_critical_inspection_rate,Historical violations,0.005644085129657128,29,0.003944630778901326,20,24.5,False
-historical_inspections_with_critical,Historical violations,0.02769357740560636,12,0.0004102480770029171,38,25.0,False
-latest_day_mean_violations,Historical violations,0.015602553240062277,20,0.0009255802922788492,33,26.5,False
-latest_day_repeated_code_share,Historical violation recurrence,0.014215465012641103,22,0.0007097226083663033,35,28.5,False
-historical_boro,Historical categorical characteristics,0.025061875526623468,14,-0.00027428983886823577,43,28.5,False
-latest_day_repeated_violation_codes,Historical violation recurrence,0.013187160618822347,24,0.0007623730428642173,34,29.0,False
-reference_month,Historical inspection activity,0.0017268551635293504,34,0.0021809669816912347,25,29.5,False
-historical_inspection_count,Historical inspection activity,0.005602867177480065,30,0.0011453354078501121,30,30.0,False
-historical_recurring_violation_codes,Historical violation recurrence,-0.004406935995448081,43,0.00494681251399387,18,30.5,False
-days_since_latest_score,Historical scores,0.019558821607160583,16,-0.0004621619557124923,46,31.0,False
-reference_weekday,Historical inspection activity,0.013286911275974233,23,0.00016298902032003683,40,31.5,False
-historical_total_violations,Historical violations,-0.014800179918697153,51,0.006337938919868979,12,31.5,False
-historical_critical_violation_share,Historical violations,0.002581755098714922,32,0.0009779809918240457,32,32.0,False
-historical_critical_inspection_rate,Historical violations,-0.0070472324335145945,46,0.003854715550103638,21,33.5,False
-recent_vs_historical_violation_change,Historical violations,-0.005818032945185436,44,0.003006978390898962,23,33.5,False
-recent_mean_critical_violations,Historical violations,-0.013378830295398814,49,0.004214953486708417,19,34.0,False
-historical_scored_inspection_count,Historical scores,0.0025187483176221546,33,0.000654069161139681,37,35.0,False
-historical_score_availability,Historical scores,0.01257345318926113,25,-0.000567898945040568,50,37.5,False
-historical_inspections_with_violations,Historical violations,0.000841984028889442,35,-0.00024281503430156892,42,38.5,False
-historical_events_per_inspection_day,Historical inspection activity,0.00014515976903339833,36,0.0001089920518752896,41,38.5,False
-historical_recurring_code_share,Historical violation recurrence,-0.01401883013940015,50,0.0016148477376564108,27,38.5,False
-historical_latest_score_change,Historical scores,-0.007521064786246612,47,0.0010904540479377057,31,39.0,False
-historical_max_score,Historical scores,0.007966059885945499,28,-0.0006318006567110235,51,39.5,False
-historical_scored_days,Historical scores,0.0,37,-0.0003303132508389428,45,41.0,False
-historical_total_unknown_criticality,Historical violations,-0.012677124686954144,48,0.0006818673185984281,36,42.0,False
-latest_day_has_critical_violation,Historical violations,0.0,38,-0.0004621619557124923,47,42.5,False
-latest_day_inspection_count,Historical inspection context,0.0,39,-0.0005418167847865085,48,43.5,False
-latest_day_unique_violation_codes,Historical violation recurrence,-0.0067164985989343505,45,-0.00027657858047940297,44,44.5,False
-historical_inspection_dates,Historical inspection activity,-0.0016032371693217584,41,-0.0005472813830629475,49,45.0,False
-historical_total_noncritical_violations,Historical violations,-0.017805363108672267,52,0.00040917836283962397,39,45.5,False
-reference_quarter,Historical inspection activity,0.0,40,-0.0016433456594717067,52,46.0,False
+historical_inspection_dates,Historical inspection activity,0.7003818943003643,1,0.025776063429533293,1,1.0,True
+historical_coverage_days,Historical inspection activity,0.3438684774775858,2,0.02558757794170232,2,2.0,True
+historical_cuisine,Historical categorical characteristics,0.2630133353991969,3,0.01669104498949856,3,3.0,True
+historical_latest_score_change,Historical scores,0.2400718610513664,5,0.010510963129407424,5,5.0,True
+historical_mean_score,Historical scores,0.16891621548602204,7,0.01412376426652362,4,5.5,True
+historical_previous_score,Historical scores,0.2084884143354099,6,0.008327828513481083,6,6.0,True
+historical_total_critical_violations,Historical violations,0.24416113776700107,4,0.004151568596678023,11,7.5,False
+historical_latest_inspection_type,Historical categorical characteristics,0.16016391350545725,8,0.007953932420184828,7,7.5,True
+historical_latest_score,Historical scores,0.053211656448005226,15,0.006202059097441093,9,12.0,False
+historical_critical_inspection_rate,Historical violations,0.045184026331845574,16,0.006388119883059562,8,12.0,False
+latest_day_repeated_violation_codes,Historical violation recurrence,0.06650488722951486,14,0.0021500563743182656,14,14.0,False
+latest_day_unique_violation_codes,Historical violation recurrence,0.03518211430809508,19,0.002501891289103919,12,15.5,False
+historical_unique_violation_codes,Historical violation recurrence,0.042685046634671764,17,0.0018443019609720279,15,16.0,False
+latest_day_mean_violations,Historical violations,0.023540401548599377,22,0.0021651985257329586,13,17.5,False
+historical_score_availability,Historical scores,0.03738371313495605,18,0.001433961740045997,19,18.5,False
+recent_mean_score,Historical scores,0.12457179739823196,9,-0.00029379661000907833,31,20.0,False
+days_since_previous_inspection,Historical inspection activity,0.024329246189387633,21,0.0005721625156219102,20,20.5,False
+latest_day_inspection_count,Historical inspection context,0.005007057402582759,32,0.005657971155981012,10,21.0,False
+historical_mean_inspection_gap_days,Historical inspection activity,0.019914004778287264,25,0.0014517335571846868,18,21.5,False
+historical_total_violations,Historical violations,0.08810416223298603,10,-0.0006674594382589883,35,22.5,False
+historical_score_std,Historical scores,0.012662909272654944,27,4.332389873911158e-05,25,26.0,False
+recent_critical_inspection_rate,Historical violations,0.011573656269983346,28,0.0001533439701831174,24,26.0,False
+historical_total_unknown_criticality,Historical violations,0.007131918634023293,31,0.00023656576134289953,22,26.5,False
+latest_day_has_critical_violation,Historical violations,0.0020878425699695667,34,0.0002993265117346544,21,27.5,False
+historical_inspection_count,Historical inspection activity,0.00034989218495695695,39,0.0015720912654695108,16,27.5,False
+reference_quarter,Historical inspection activity,0.0025502694549153658,33,0.00016093348362697935,23,28.0,False
+recent_score_std,Historical scores,0.009288013353669555,30,-1.7759130543226752e-05,26,28.0,False
+historical_mean_critical_violations,Historical violations,0.07964504739039917,11,-0.002216888271415374,46,28.5,False
+historical_boro,Historical categorical characteristics,0.014247051392871057,26,-0.00035027476108380197,32,29.0,False
+historical_scored_days,Historical scores,0.07309860204900076,12,-0.002857339263175729,48,30.0,False
+historical_documented_violation_rate,Historical violations,0.0105508976688661,29,-0.0005944421596846938,33,31.0,False
+historical_scored_inspection_count,Historical scores,0.07309860204900076,13,-0.002857339263175729,49,31.0,False
+historical_min_score,Historical scores,-0.0024047221865107103,45,0.0015688390585108624,17,31.0,False
+historical_recurring_violation_codes,Historical violation recurrence,0.03134939903768732,20,-0.0015743397329968545,43,31.5,False
+latest_day_mean_critical_violations,Historical violations,0.0019430791366744416,36,-0.00026043760397940206,30,33.0,False
+reference_weekday,Historical inspection activity,0.002033156432968397,35,-0.0006079429276288018,34,34.5,False
+days_since_latest_score,Historical scores,-0.0011893025881054343,43,-0.00023727653618770271,29,36.0,False
+recent_mean_violations,Historical violations,0.020923768899626084,23,-0.0030166787651970004,50,36.5,False
+historical_total_noncritical_violations,Historical violations,-0.0032351985992040257,47,-0.0002253063727041038,28,37.5,False
+historical_mean_violations,Historical violations,0.01993986623223769,24,-0.0032999422632969287,52,38.0,False
+historical_median_score,Historical scores,-0.008033724047227863,51,-0.00013089791917293426,27,39.0,False
+historical_critical_violation_share,Historical violations,0.00024747972163474685,40,-0.0010898510566698326,41,40.5,False
+historical_events_per_inspection_day,Historical inspection activity,-0.00011824370237185633,41,-0.000998807552871872,40,40.5,False
+historical_score_range,Historical scores,-0.002450592770593829,46,-0.0008689739249777562,36,41.0,False
+reference_month,Historical inspection activity,-0.0014770555990097022,44,-0.0009415134648123935,38,41.0,False
+recent_mean_critical_violations,Historical violations,0.0018827441660487665,37,-0.0020061835793989237,45,41.0,False
+recent_vs_historical_violation_change,Historical violations,-0.0003986382911982389,42,-0.0013634873845489448,42,42.0,False
+historical_recurring_code_share,Historical violation recurrence,-0.004250926122392329,49,-0.0009189974315315208,37,43.0,False
+historical_inspections_with_critical,Historical violations,0.0018132833296789386,38,-0.0032634060316804716,51,44.5,False
+historical_max_score,Historical scores,-0.011541495352524933,52,-0.0009735038360228598,39,45.5,False
+latest_day_repeated_code_share,Historical violation recurrence,-0.0041850485320068746,48,-0.001996042196237768,44,46.0,False
+historical_inspections_with_violations,Historical violations,-0.0066722413134630894,50,-0.002437379305104259,47,48.5,False

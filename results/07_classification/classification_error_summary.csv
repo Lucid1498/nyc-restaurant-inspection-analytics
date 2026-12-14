@@ -1,5 +1,5 @@
 outcome,observation_count,observation_share_pct
-True negative,167,20.95357590966123
-False positive,300,37.641154328732746
-False negative,43,5.395232120451694
-True positive,287,36.01003764115433
+True negative,1584,24.15002286933984
+False positive,2268,34.57844183564568
+False negative,529,8.065253849672207
+True positive,2178,33.20628144534228

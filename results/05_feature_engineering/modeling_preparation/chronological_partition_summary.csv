@@ -1,4 +1,4 @@
-partition,observation_count,unique_restaurants,earliest_reference_date,latest_reference_date,earliest_target_date,latest_target_date,share_of_original_population_pct,share_of_retained_population_pct
-Training,30784,17539,2015-09-24,2024-12-30,2015-10-14,2025-01-14,69.96045634289351,95.56390277217272
-Validation,632,626,2025-01-15,2025-06-07,2025-02-05,2025-06-11,1.4362983500749964,1.9619408313413838
-Test,797,780,2025-06-12,2025-10-18,2025-06-20,2025-10-21,1.8112813053952095,2.474156396485891
+partition,observation_count,unique_restaurants,earliest_reference_date,latest_reference_date,earliest_prediction_date,latest_prediction_date,earliest_target_date,latest_target_date,carried_forward_observations,carried_forward_pct,median_history_age_days,median_forecast_horizon_days,share_of_original_population_pct,share_of_retained_population_pct
+Training,30784,17539,2015-09-24,2024-12-30,2015-09-24,2024-12-30,2015-10-14,2025-01-14,0,0.0,0.0,363.0,69.96,70.27
+Validation,6464,6029,2022-02-10,2025-06-07,2025-01-15,2025-06-07,2025-01-16,2025-06-11,5832,90.22,262.5,63.0,14.69,14.76
+Test,6559,5946,2022-08-06,2025-10-18,2025-06-12,2025-10-18,2025-06-13,2025-10-21,5762,87.85,322.0,62.0,14.91,14.97

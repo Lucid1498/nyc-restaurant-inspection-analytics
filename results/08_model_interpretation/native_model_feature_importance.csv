@@ -1,182 +1,365 @@
 task,model,transformed_feature,interpretation_type,native_value,absolute_value,native_rank
-Classification,Random Forest,numeric__historical_previous_score,Impurity-based importance,0.10702282721505493,0.10702282721505493,1
-Classification,Random Forest,numeric__historical_coverage_days,Impurity-based importance,0.050378527323753614,0.050378527323753614,2
-Classification,Random Forest,numeric__days_since_previous_inspection,Impurity-based importance,0.04207324872707401,0.04207324872707401,3
-Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Initial Inspection,Impurity-based importance,0.04174801710359546,0.04174801710359546,4
-Classification,Random Forest,numeric__historical_mean_violations,Impurity-based importance,0.041514413457393574,0.041514413457393574,5
-Classification,Random Forest,numeric__historical_mean_inspection_gap_days,Impurity-based importance,0.04073193171861377,0.04073193171861377,6
-Classification,Random Forest,numeric__historical_mean_score,Impurity-based importance,0.031851851332795646,0.031851851332795646,7
-Classification,Random Forest,numeric__reference_month,Impurity-based importance,0.031107330746640318,0.031107330746640318,8
-Classification,Random Forest,numeric__historical_critical_violation_share,Impurity-based importance,0.02757038414987144,0.02757038414987144,9
-Classification,Random Forest,numeric__historical_median_score,Impurity-based importance,0.027083734876581778,0.027083734876581778,10
-Classification,Random Forest,numeric__recent_mean_score,Impurity-based importance,0.027021934414876565,0.027021934414876565,11
-Classification,Random Forest,numeric__historical_mean_critical_violations,Impurity-based importance,0.027000244561622033,0.027000244561622033,12
-Classification,Random Forest,numeric__historical_min_score,Impurity-based importance,0.024975139967903553,0.024975139967903553,13
-Classification,Random Forest,numeric__reference_weekday,Impurity-based importance,0.024315366491337167,0.024315366491337167,14
-Classification,Random Forest,numeric__historical_latest_score,Impurity-based importance,0.024083822827326292,0.024083822827326292,15
-Classification,Random Forest,numeric__historical_total_critical_violations,Impurity-based importance,0.023537552925960204,0.023537552925960204,16
-Classification,Random Forest,numeric__historical_max_score,Impurity-based importance,0.02336707518451924,0.02336707518451924,17
-Classification,Random Forest,numeric__recent_mean_violations,Impurity-based importance,0.022169635347962107,0.022169635347962107,18
-Classification,Random Forest,numeric__historical_recurring_code_share,Impurity-based importance,0.020100649128486556,0.020100649128486556,19
-Classification,Random Forest,numeric__recent_score_std,Impurity-based importance,0.01932699089214087,0.01932699089214087,20
-Classification,Random Forest,numeric__historical_latest_score_change,Impurity-based importance,0.017643019208846367,0.017643019208846367,21
-Classification,Random Forest,numeric__historical_score_std,Impurity-based importance,0.017436106461666715,0.017436106461666715,22
-Classification,Random Forest,numeric__recent_mean_critical_violations,Impurity-based importance,0.01576507049625583,0.01576507049625583,23
-Classification,Random Forest,numeric__historical_score_range,Impurity-based importance,0.014870384176377913,0.014870384176377913,24
-Classification,Random Forest,numeric__historical_unique_violation_codes,Impurity-based importance,0.013844889706867933,0.013844889706867933,25
-Classification,Random Forest,numeric__historical_total_violations,Impurity-based importance,0.013069059132442648,0.013069059132442648,26
-Classification,Random Forest,numeric__historical_total_noncritical_violations,Impurity-based importance,0.01252420250694646,0.01252420250694646,27
-Classification,Random Forest,numeric__latest_day_repeated_code_share,Impurity-based importance,0.01231295151984694,0.01231295151984694,28
-Classification,Random Forest,categorical__historical_cuisine_Chinese,Impurity-based importance,0.011505385752418265,0.011505385752418265,29
-Classification,Random Forest,categorical__historical_cuisine_Donuts,Impurity-based importance,0.010885977971592806,0.010885977971592806,30
-Classification,Random Forest,numeric__latest_day_unique_violation_codes,Impurity-based importance,0.009534746383702067,0.009534746383702067,31
-Classification,Random Forest,numeric__reference_quarter,Impurity-based importance,0.009511679708085984,0.009511679708085984,32
-Classification,Random Forest,numeric__latest_day_mean_violations,Impurity-based importance,0.009321370077855901,0.009321370077855901,33
-Classification,Random Forest,numeric__latest_day_mean_critical_violations,Impurity-based importance,0.009010151269124848,0.009010151269124848,34
-Classification,Random Forest,categorical__historical_boro_Manhattan,Impurity-based importance,0.008895198188809591,0.008895198188809591,35
-Classification,Random Forest,categorical__historical_cuisine_Coffee/Tea,Impurity-based importance,0.008471082800619074,0.008471082800619074,36
-Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Re-inspection,Impurity-based importance,0.006936184270687218,0.006936184270687218,37
-Classification,Random Forest,categorical__historical_boro_Brooklyn,Impurity-based importance,0.006396987621246811,0.006396987621246811,38
-Classification,Random Forest,categorical__historical_cuisine_American,Impurity-based importance,0.006321123560816041,0.006321123560816041,39
-Classification,Random Forest,numeric__historical_critical_inspection_rate,Impurity-based importance,0.0060244915806190995,0.0060244915806190995,40
-Classification,Random Forest,categorical__historical_boro_Queens,Impurity-based importance,0.005772020934232541,0.005772020934232541,41
-Classification,Random Forest,numeric__recent_vs_historical_violation_change,Impurity-based importance,0.005658292105979168,0.005658292105979168,42
-Classification,Random Forest,numeric__historical_recurring_violation_codes,Impurity-based importance,0.0055590420720447765,0.0055590420720447765,43
-Classification,Random Forest,numeric__latest_day_repeated_violation_codes,Impurity-based importance,0.005400196506967175,0.005400196506967175,44
-Classification,Random Forest,categorical__historical_boro_Bronx,Impurity-based importance,0.004701345518588957,0.004701345518588957,45
-Classification,Random Forest,numeric__historical_score_availability,Impurity-based importance,0.004518377488869434,0.004518377488869434,46
-Classification,Random Forest,numeric__recent_critical_inspection_rate,Impurity-based importance,0.004449463961087854,0.004449463961087854,47
-Classification,Random Forest,categorical__historical_cuisine_Indian,Impurity-based importance,0.004409100678417148,0.004409100678417148,48
-Classification,Random Forest,categorical__historical_cuisine_Latin American,Impurity-based importance,0.004076730242417744,0.004076730242417744,49
-Classification,Random Forest,categorical__historical_cuisine_Caribbean,Impurity-based importance,0.0040394354581294355,0.0040394354581294355,50
-Classification,Random Forest,numeric__historical_events_per_inspection_day,Impurity-based importance,0.003751052327281667,0.003751052327281667,51
-Classification,Random Forest,categorical__historical_cuisine_Thai,Impurity-based importance,0.0028289017065251973,0.0028289017065251973,52
-Classification,Random Forest,categorical__historical_cuisine_Asian/Asian Fusion,Impurity-based importance,0.0026161921036540942,0.0026161921036540942,53
-Classification,Random Forest,categorical__historical_cuisine_Hamburgers,Impurity-based importance,0.002613393562260232,0.002613393562260232,54
-Classification,Random Forest,categorical__historical_cuisine_Pizza,Impurity-based importance,0.0023477364644239897,0.0023477364644239897,55
-Classification,Random Forest,numeric__historical_inspections_with_critical,Impurity-based importance,0.002238057326660819,0.002238057326660819,56
-Classification,Random Forest,categorical__historical_cuisine_Mexican,Impurity-based importance,0.002207761566578044,0.002207761566578044,57
-Classification,Random Forest,numeric__historical_documented_violation_rate,Impurity-based importance,0.002197978764036532,0.002197978764036532,58
-Classification,Random Forest,numeric__historical_inspections_with_violations,Impurity-based importance,0.0021746483014522832,0.0021746483014522832,59
-Classification,Random Forest,categorical__historical_boro_Staten Island,Impurity-based importance,0.0018982109445913186,0.0018982109445913186,60
-Classification,Random Forest,categorical__historical_cuisine_Japanese,Impurity-based importance,0.0018212705326509449,0.0018212705326509449,61
-Classification,Random Forest,categorical__historical_cuisine_Italian,Impurity-based importance,0.0018146818490553617,0.0018146818490553617,62
-Classification,Random Forest,categorical__historical_cuisine_Bakery Products/Desserts,Impurity-based importance,0.001748103107733366,0.001748103107733366,63
-Classification,Random Forest,numeric__historical_inspection_count,Impurity-based importance,0.0016831397571980993,0.0016831397571980993,64
-Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Initial Inspection,Impurity-based importance,0.0016137914595729201,0.0016137914595729201,65
-Classification,Random Forest,numeric__days_since_latest_score,Impurity-based importance,0.0013011179913811706,0.0013011179913811706,66
-Classification,Random Forest,categorical__historical_cuisine_Spanish,Impurity-based importance,0.001128817572342944,0.001128817572342944,67
-Classification,Random Forest,numeric__historical_scored_days,Impurity-based importance,0.000999729701957178,0.000999729701957178,68
-Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Re-inspection,Impurity-based importance,0.00099714443324983,0.00099714443324983,69
-Classification,Random Forest,numeric__historical_inspection_dates,Impurity-based importance,0.0008886658073929635,0.0008886658073929635,70
-Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Initial Inspection,Impurity-based importance,0.0008572483692566242,0.0008572483692566242,71
-Classification,Random Forest,categorical__historical_cuisine_Sandwiches,Impurity-based importance,0.0008397017082365883,0.0008397017082365883,72
-Classification,Random Forest,numeric__latest_day_has_critical_violation,Impurity-based importance,0.0007916385953226869,0.0007916385953226869,73
-Classification,Random Forest,numeric__latest_day_inspection_count,Impurity-based importance,0.0007830772227744053,0.0007830772227744053,74
-Classification,Random Forest,categorical__historical_cuisine_Chicken,Impurity-based importance,0.0007328880861030782,0.0007328880861030782,75
-Classification,Random Forest,numeric__historical_scored_inspection_count,Impurity-based importance,0.0007312946695835592,0.0007312946695835592,76
-Classification,Random Forest,categorical__historical_cuisine_Southeast Asian,Impurity-based importance,0.0007241918646776898,0.0007241918646776898,77
-Classification,Random Forest,numeric__historical_total_unknown_criticality,Impurity-based importance,0.0006904893086103998,0.0006904893086103998,78
-Classification,Random Forest,categorical__historical_cuisine_Tex-Mex,Impurity-based importance,0.0006779442412458163,0.0006779442412458163,79
-Classification,Random Forest,categorical__historical_cuisine_French,Impurity-based importance,0.0006091033069290564,0.0006091033069290564,80
-Classification,Random Forest,categorical__historical_cuisine_Bagels/Pretzels,Impurity-based importance,0.0005984396427370204,0.0005984396427370204,81
-Classification,Random Forest,categorical__historical_cuisine_Jewish/Kosher,Impurity-based importance,0.0005844615746690664,0.0005844615746690664,82
-Classification,Random Forest,categorical__historical_cuisine_Mediterranean,Impurity-based importance,0.0004778663093050897,0.0004778663093050897,83
-Classification,Random Forest,categorical__historical_cuisine_Korean,Impurity-based importance,0.00047393497232094383,0.00047393497232094383,84
-Classification,Random Forest,categorical__historical_latest_inspection_type_Multiple inspection types,Impurity-based importance,0.0004546488903322915,0.0004546488903322915,85
-Classification,Random Forest,categorical__historical_cuisine_Seafood,Impurity-based importance,0.0004250604280426126,0.0004250604280426126,86
-Classification,Random Forest,categorical__historical_cuisine_Peruvian,Impurity-based importance,0.0003800130421495034,0.0003800130421495034,87
-Classification,Random Forest,categorical__historical_cuisine_Greek,Impurity-based importance,0.00032990123676161055,0.00032990123676161055,88
-Classification,Random Forest,categorical__historical_cuisine_Frozen Desserts,Impurity-based importance,0.0003270008566531412,0.0003270008566531412,89
-Classification,Random Forest,"categorical__historical_cuisine_Juice, Smoothies, Fruit Salads",Impurity-based importance,0.0003202853396927561,0.0003202853396927561,90
-Classification,Random Forest,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Initial Inspection,Impurity-based importance,0.000301207411755368,0.000301207411755368,91
-Classification,Random Forest,categorical__historical_cuisine_Irish,Impurity-based importance,0.00028023619378867695,0.00028023619378867695,92
-Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Reopening Inspection,Impurity-based importance,0.0002561291665885034,0.0002561291665885034,93
-Classification,Random Forest,categorical__historical_cuisine_Middle Eastern,Impurity-based importance,0.00019997214307079854,0.00019997214307079854,94
-Classification,Random Forest,categorical__historical_cuisine_Salads,Impurity-based importance,0.00019350947747164284,0.00019350947747164284,95
-Classification,Random Forest,numeric__missingindicator_latest_day_repeated_code_share,Impurity-based importance,0.00019200205315936464,0.00019200205315936464,96
-Classification,Random Forest,categorical__historical_latest_inspection_type_Inter-Agency Task Force / Initial Inspection,Impurity-based importance,0.00016765407349603257,0.00016765407349603257,97
-Classification,Random Forest,categorical__historical_cuisine_African,Impurity-based importance,0.0001483918499212982,0.0001483918499212982,98
-Classification,Random Forest,categorical__historical_cuisine_Steakhouse,Impurity-based importance,0.0001406359548248197,0.0001406359548248197,99
-Classification,Random Forest,categorical__historical_cuisine_Fusion,Impurity-based importance,0.0001322404162258062,0.0001322404162258062,100
-Classification,Random Forest,categorical__historical_cuisine_Bottled Beverages,Impurity-based importance,0.00012934859755930658,0.00012934859755930658,101
-Classification,Random Forest,categorical__historical_cuisine_Eastern European,Impurity-based importance,0.00012905551951884962,0.00012905551951884962,102
-Classification,Random Forest,categorical__historical_cuisine_Other,Impurity-based importance,0.0001264251643820499,0.0001264251643820499,103
-Classification,Random Forest,categorical__historical_cuisine_Turkish,Impurity-based importance,0.00010969499101884069,0.00010969499101884069,104
-Classification,Random Forest,categorical__historical_cuisine_Sandwiches/Salads/Mixed Buffet,Impurity-based importance,0.00010299185871049681,0.00010299185871049681,105
-Classification,Random Forest,categorical__historical_cuisine_Filipino,Impurity-based importance,9.195370121202275e-05,9.195370121202275e-05,106
-Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Reopening Inspection,Impurity-based importance,8.670296142140756e-05,8.670296142140756e-05,107
-Classification,Random Forest,numeric__missingindicator_historical_latest_score_change,Impurity-based importance,8.603011184998082e-05,8.603011184998082e-05,108
-Classification,Random Forest,categorical__historical_cuisine_Vegetarian,Impurity-based importance,6.551297868867583e-05,6.551297868867583e-05,109
-Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Compliance Inspection,Impurity-based importance,6.412846032366694e-05,6.412846032366694e-05,110
-Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Compliance Inspection,Impurity-based importance,5.965665672404809e-05,5.965665672404809e-05,111
-Classification,Random Forest,numeric__missingindicator_recent_score_std,Impurity-based importance,5.223632562116332e-05,5.223632562116332e-05,112
-Classification,Random Forest,categorical__historical_cuisine_Pakistani,Impurity-based importance,4.9422581529211465e-05,4.9422581529211465e-05,113
-Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Re-inspection,Impurity-based importance,4.258807082056132e-05,4.258807082056132e-05,114
-Classification,Random Forest,categorical__historical_cuisine_Bangladeshi,Impurity-based importance,3.766762443147749e-05,3.766762443147749e-05,115
-Classification,Random Forest,numeric__missingindicator_historical_mean_inspection_gap_days,Impurity-based importance,3.2915169552197924e-05,3.2915169552197924e-05,116
-Classification,Random Forest,categorical__historical_cuisine_English,Impurity-based importance,3.0459468713860348e-05,3.0459468713860348e-05,117
-Classification,Random Forest,categorical__historical_cuisine_Continental,Impurity-based importance,1.9654820769718072e-05,1.9654820769718072e-05,118
-Classification,Random Forest,numeric__missingindicator_historical_score_std,Impurity-based importance,1.880448923804077e-05,1.880448923804077e-05,119
-Classification,Random Forest,categorical__historical_cuisine_Chinese/Japanese,Impurity-based importance,1.7584461241931716e-05,1.7584461241931716e-05,120
-Classification,Random Forest,numeric__missingindicator_historical_max_score,Impurity-based importance,1.7158074840061368e-05,1.7158074840061368e-05,121
-Classification,Random Forest,numeric__missingindicator_days_since_previous_inspection,Impurity-based importance,1.6941578766638103e-05,1.6941578766638103e-05,122
-Classification,Random Forest,categorical__historical_cuisine_German,Impurity-based importance,1.4186168622600213e-05,1.4186168622600213e-05,123
-Classification,Random Forest,categorical__historical_cuisine_Chinese/Cuban,Impurity-based importance,1.3142827487360184e-05,1.3142827487360184e-05,124
-Classification,Random Forest,categorical__historical_cuisine_New American,Impurity-based importance,1.167437757295008e-05,1.167437757295008e-05,125
-Classification,Random Forest,numeric__missingindicator_historical_min_score,Impurity-based importance,1.0426372649952459e-05,1.0426372649952459e-05,126
-Classification,Random Forest,numeric__missingindicator_historical_score_range,Impurity-based importance,9.450403465287282e-06,9.450403465287282e-06,127
-Classification,Random Forest,numeric__missingindicator_historical_previous_score,Impurity-based importance,7.94343358247241e-06,7.94343358247241e-06,128
-Classification,Random Forest,numeric__missingindicator_historical_mean_score,Impurity-based importance,5.30906473705134e-06,5.30906473705134e-06,129
-Classification,Random Forest,numeric__missingindicator_recent_mean_score,Impurity-based importance,4.624244171155169e-06,4.624244171155169e-06,130
-Classification,Random Forest,numeric__missingindicator_historical_latest_score,Impurity-based importance,0.0,0.0,131
-Classification,Random Forest,numeric__missingindicator_days_since_latest_score,Impurity-based importance,0.0,0.0,132
-Classification,Random Forest,categorical__historical_cuisine_Fruits/Vegetables,Impurity-based importance,0.0,0.0,133
-Classification,Random Forest,numeric__missingindicator_historical_critical_violation_share,Impurity-based importance,0.0,0.0,134
-Classification,Random Forest,categorical__historical_cuisine_Australian,Impurity-based importance,0.0,0.0,135
-Classification,Random Forest,categorical__historical_cuisine_Afghan,Impurity-based importance,0.0,0.0,136
-Classification,Random Forest,categorical__historical_cuisine_Armenian,Impurity-based importance,0.0,0.0,137
-Classification,Random Forest,categorical__historical_cuisine_Barbecue,Impurity-based importance,0.0,0.0,138
-Classification,Random Forest,categorical__historical_cuisine_Basque,Impurity-based importance,0.0,0.0,139
-Classification,Random Forest,numeric__missingindicator_historical_median_score,Impurity-based importance,0.0,0.0,140
-Classification,Random Forest,numeric__missingindicator_historical_recurring_code_share,Impurity-based importance,0.0,0.0,141
-Classification,Random Forest,categorical__historical_cuisine_Czech,Impurity-based importance,0.0,0.0,142
-Classification,Random Forest,categorical__historical_cuisine_Creole/Cajun,Impurity-based importance,0.0,0.0,143
-Classification,Random Forest,categorical__historical_cuisine_Californian,Impurity-based importance,0.0,0.0,144
-Classification,Random Forest,categorical__historical_cuisine_Chilean,Impurity-based importance,0.0,0.0,145
-Classification,Random Forest,categorical__historical_cuisine_Creole,Impurity-based importance,0.0,0.0,146
-Classification,Random Forest,categorical__historical_cuisine_Egyptian,Impurity-based importance,0.0,0.0,147
-Classification,Random Forest,categorical__historical_cuisine_Brazilian,Impurity-based importance,0.0,0.0,148
-Classification,Random Forest,categorical__historical_cuisine_Cajun,Impurity-based importance,0.0,0.0,149
-Classification,Random Forest,categorical__historical_cuisine_Iranian,Impurity-based importance,0.0,0.0,150
-Classification,Random Forest,categorical__historical_cuisine_Indonesian,Impurity-based importance,0.0,0.0,151
-Classification,Random Forest,categorical__historical_cuisine_Hotdogs/Pretzels,Impurity-based importance,0.0,0.0,152
-Classification,Random Forest,categorical__historical_cuisine_Hotdogs,Impurity-based importance,0.0,0.0,153
-Classification,Random Forest,categorical__historical_cuisine_Haute Cuisine,Impurity-based importance,0.0,0.0,154
-Classification,Random Forest,categorical__historical_cuisine_Hawaiian,Impurity-based importance,0.0,0.0,155
-Classification,Random Forest,categorical__historical_cuisine_Ethiopian,Impurity-based importance,0.0,0.0,156
-Classification,Random Forest,categorical__historical_cuisine_Pancakes/Waffles,Impurity-based importance,0.0,0.0,157
-Classification,Random Forest,categorical__historical_cuisine_Moroccan,Impurity-based importance,0.0,0.0,158
-Classification,Random Forest,categorical__historical_cuisine_New French,Impurity-based importance,0.0,0.0,159
-Classification,Random Forest,categorical__historical_cuisine_Not Listed/Not Applicable,Impurity-based importance,0.0,0.0,160
-Classification,Random Forest,categorical__historical_cuisine_Lebanese,Impurity-based importance,0.0,0.0,161
-Classification,Random Forest,categorical__historical_cuisine_Nuts/Confectionary,Impurity-based importance,0.0,0.0,162
-Classification,Random Forest,categorical__historical_cuisine_Polish,Impurity-based importance,0.0,0.0,163
-Classification,Random Forest,categorical__historical_cuisine_Polynesian,Impurity-based importance,0.0,0.0,164
-Classification,Random Forest,categorical__historical_cuisine_Portuguese,Impurity-based importance,0.0,0.0,165
-Classification,Random Forest,categorical__historical_cuisine_Soups,Impurity-based importance,0.0,0.0,166
-Classification,Random Forest,categorical__historical_cuisine_Soul Food,Impurity-based importance,0.0,0.0,167
-Classification,Random Forest,categorical__historical_cuisine_Scandinavian,Impurity-based importance,0.0,0.0,168
-Classification,Random Forest,categorical__historical_cuisine_Russian,Impurity-based importance,0.0,0.0,169
-Classification,Random Forest,categorical__historical_cuisine_Southwestern,Impurity-based importance,0.0,0.0,170
-Classification,Random Forest,categorical__historical_cuisine_Soups/Salads/Sandwiches,Impurity-based importance,0.0,0.0,171
-Classification,Random Forest,categorical__historical_cuisine_Tapas,Impurity-based importance,0.0,0.0,172
-Classification,Random Forest,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Compliance Inspection,Impurity-based importance,0.0,0.0,173
-Classification,Random Forest,categorical__historical_latest_inspection_type_Calorie Posting / Initial Inspection,Impurity-based importance,0.0,0.0,174
-Classification,Random Forest,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Re-inspection,Impurity-based importance,0.0,0.0,175
-Classification,Random Forest,categorical__historical_cuisine_Vegan,Impurity-based importance,0.0,0.0,176
-Classification,Random Forest,categorical__historical_latest_inspection_type_Cycle Inspection / Second Compliance Inspection,Impurity-based importance,0.0,0.0,177
-Classification,Random Forest,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Second Compliance Inspection,Impurity-based importance,0.0,0.0,178
-Classification,Random Forest,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Initial Inspection,Impurity-based importance,0.0,0.0,179
-Classification,Random Forest,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Limited Inspection,Impurity-based importance,0.0,0.0,180
-Classification,Random Forest,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Re-inspection,Impurity-based importance,0.0,0.0,181
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Indian,Regression coefficient,4.837347663410799,4.837347663410799,1
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Donuts,Regression coefficient,-3.755184575244688,3.755184575244688,2
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Bangladeshi,Regression coefficient,2.976254830213487,2.976254830213487,3
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Hamburgers,Regression coefficient,-2.9518554490253375,2.9518554490253375,4
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Thai,Regression coefficient,2.703860469244938,2.703860469244938,5
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Other,Regression coefficient,-2.685194545415729,2.685194545415729,6
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_African,Regression coefficient,2.442762104670313,2.442762104670313,7
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Asian/Asian Fusion,Regression coefficient,2.399362762857853,2.399362762857853,8
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Coffee/Tea,Regression coefficient,-2.364643666987457,2.364643666987457,9
+Regression,Ridge Regression - Tuned 2,numeric__historical_inspection_dates,Regression coefficient,2.2604393164053467,2.2604393164053467,10
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Chinese,Regression coefficient,2.1937703684972774,2.1937703684972774,11
+Regression,Ridge Regression - Tuned 2,numeric__historical_coverage_days,Regression coefficient,-2.1357960951989847,2.1357960951989847,12
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Caribbean,Regression coefficient,2.0028492772545397,2.0028492772545397,13
+Regression,Ridge Regression - Tuned 2,"categorical__historical_cuisine_Juice, Smoothies, Fruit Salads",Regression coefficient,-1.898828348734707,1.898828348734707,14
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Tex-Mex,Regression coefficient,-1.791079304664897,1.791079304664897,15
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Cycle Inspection / Initial Inspection,Regression coefficient,-1.7835094632520714,1.7835094632520714,16
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Creole,Regression coefficient,1.7675801460895155,1.7675801460895155,17
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Frozen Desserts,Regression coefficient,-1.7228951566260247,1.7228951566260247,18
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Pakistani,Regression coefficient,1.6749341117130112,1.6749341117130112,19
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Bottled Beverages,Regression coefficient,-1.558264959686541,1.558264959686541,20
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Latin American,Regression coefficient,1.5542344299521023,1.5542344299521023,21
+Regression,Ridge Regression - Tuned 2,numeric__historical_latest_score_change,Regression coefficient,1.523425611109521,1.523425611109521,22
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Cycle Inspection / Re-inspection,Regression coefficient,1.5216625554703673,1.5216625554703673,23
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Salads,Regression coefficient,-1.5111205995519155,1.5111205995519155,24
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Initial Inspection,Regression coefficient,1.4828394806573253,1.4828394806573253,25
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Multiple inspection types,Regression coefficient,-1.480777505492611,1.480777505492611,26
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Reopening Inspection,Regression coefficient,-1.4392333438309695,1.4392333438309695,27
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Inter-Agency Task Force / Initial Inspection,Regression coefficient,1.420597032213986,1.420597032213986,28
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Re-inspection,Regression coefficient,1.3846982104292491,1.3846982104292491,29
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Sandwiches,Regression coefficient,-1.3707865410624875,1.3707865410624875,30
+Regression,Ridge Regression - Tuned 2,numeric__historical_previous_score,Regression coefficient,1.2516357251405386,1.2516357251405386,31
+Regression,Ridge Regression - Tuned 2,numeric__historical_mean_score,Regression coefficient,1.2307462959200732,1.2307462959200732,32
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Filipino,Regression coefficient,1.183361917785452,1.183361917785452,33
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Spanish,Regression coefficient,1.1341716095010388,1.1341716095010388,34
+Regression,Ridge Regression - Tuned 2,numeric__historical_latest_score,Regression coefficient,-1.085655167318456,1.085655167318456,35
+Regression,Ridge Regression - Tuned 2,numeric__historical_total_critical_violations,Regression coefficient,1.079061591853642,1.079061591853642,36
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_American,Regression coefficient,-1.0453625855363182,1.0453625855363182,37
+Regression,Ridge Regression - Tuned 2,numeric__historical_scored_inspection_count,Regression coefficient,-1.0336674815344704,1.0336674815344704,38
+Regression,Ridge Regression - Tuned 2,numeric__historical_scored_days,Regression coefficient,-1.0336674815344704,1.0336674815344704,39
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Korean,Regression coefficient,1.0040087210328554,1.0040087210328554,40
+Regression,Ridge Regression - Tuned 2,numeric__recent_mean_score,Regression coefficient,0.9788354017092525,0.9788354017092525,41
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Sandwiches/Salads/Mixed Buffet,Regression coefficient,-0.9771697863833869,0.9771697863833869,42
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_New American,Regression coefficient,-0.9707036048655682,0.9707036048655682,43
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Hotdogs/Pretzels,Regression coefficient,-0.9273904942153506,0.9273904942153506,44
+Regression,Ridge Regression - Tuned 2,numeric__historical_mean_critical_violations,Regression coefficient,0.8600232357768913,0.8600232357768913,45
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Hawaiian,Regression coefficient,-0.8525288142653408,0.8525288142653408,46
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Bagels/Pretzels,Regression coefficient,-0.8321024044013052,0.8321024044013052,47
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Greek,Regression coefficient,0.828757262418163,0.828757262418163,48
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Vegetarian,Regression coefficient,-0.8154416329201906,0.8154416329201906,49
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Fusion,Regression coefficient,0.8035590541510684,0.8035590541510684,50
+Regression,Ridge Regression - Tuned 2,numeric__latest_day_unique_violation_codes,Regression coefficient,-0.7969404513609113,0.7969404513609113,51
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Re-inspection,Regression coefficient,-0.7859170849768105,0.7859170849768105,52
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Chinese/Japanese,Regression coefficient,0.7041296039108468,0.7041296039108468,53
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Soups/Salads/Sandwiches,Regression coefficient,-0.6965468693695109,0.6965468693695109,54
+Regression,Ridge Regression - Tuned 2,numeric__historical_critical_inspection_rate,Regression coefficient,0.6919657731445797,0.6919657731445797,55
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Pizza,Regression coefficient,-0.6861357162598265,0.6861357162598265,56
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Mexican,Regression coefficient,0.6793364764769646,0.6793364764769646,57
+Regression,Ridge Regression - Tuned 2,numeric__recent_mean_critical_violations,Regression coefficient,-0.678933758561969,0.678933758561969,58
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Pancakes/Waffles,Regression coefficient,-0.6605557748115494,0.6605557748115494,59
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Cycle Inspection / Reopening Inspection,Regression coefficient,-0.635779668039584,0.635779668039584,60
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Egyptian,Regression coefficient,0.5738223488702614,0.5738223488702614,61
+Regression,Ridge Regression - Tuned 2,numeric__historical_score_availability,Regression coefficient,-0.5707980630853786,0.5707980630853786,62
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Japanese,Regression coefficient,0.5597534476809382,0.5597534476809382,63
+Regression,Ridge Regression - Tuned 2,numeric__historical_total_violations,Regression coefficient,0.5593338470074445,0.5593338470074445,64
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Cycle Inspection / Compliance Inspection,Regression coefficient,0.5506416928065158,0.5506416928065158,65
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Southeast Asian,Regression coefficient,0.5486523621310284,0.5486523621310284,66
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Soul Food,Regression coefficient,0.5115298527285983,0.5115298527285983,67
+Regression,Ridge Regression - Tuned 2,numeric__latest_day_repeated_violation_codes,Regression coefficient,0.5101999133865392,0.5101999133865392,68
+Regression,Ridge Regression - Tuned 2,numeric__historical_median_score,Regression coefficient,-0.5094037698951792,0.5094037698951792,69
+Regression,Ridge Regression - Tuned 2,numeric__historical_min_score,Regression coefficient,-0.506286562246928,0.506286562246928,70
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Jewish/Kosher,Regression coefficient,0.4925554240019398,0.4925554240019398,71
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Tapas,Regression coefficient,-0.49240789425227544,0.49240789425227544,72
+Regression,Ridge Regression - Tuned 2,numeric__days_since_previous_inspection,Regression coefficient,0.4869703788588564,0.4869703788588564,73
+Regression,Ridge Regression - Tuned 2,categorical__historical_boro_Queens,Regression coefficient,0.4678693414228602,0.4678693414228602,74
+Regression,Ridge Regression - Tuned 2,numeric__latest_day_mean_violations,Regression coefficient,0.42924535222099913,0.42924535222099913,75
+Regression,Ridge Regression - Tuned 2,numeric__historical_inspections_with_critical,Regression coefficient,-0.4158639743302523,0.4158639743302523,76
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Peruvian,Regression coefficient,0.4110585052738137,0.4110585052738137,77
+Regression,Ridge Regression - Tuned 2,categorical__historical_boro_Manhattan,Regression coefficient,-0.40762366841041303,0.40762366841041303,78
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Italian,Regression coefficient,-0.40361513620521566,0.40361513620521566,79
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Initial Inspection,Regression coefficient,0.4029136588356055,0.4029136588356055,80
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_English,Regression coefficient,-0.40234588245582253,0.40234588245582253,81
+Regression,Ridge Regression - Tuned 2,numeric__historical_score_std,Regression coefficient,-0.39248070733595875,0.39248070733595875,82
+Regression,Ridge Regression - Tuned 2,numeric__historical_unique_violation_codes,Regression coefficient,0.3825541775786864,0.3825541775786864,83
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Soups,Regression coefficient,-0.3625499584641557,0.3625499584641557,84
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Russian,Regression coefficient,-0.3517531604967786,0.3517531604967786,85
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Re-inspection,Regression coefficient,-0.3505596942904714,0.3505596942904714,86
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Middle Eastern,Regression coefficient,-0.3453567063138422,0.3453567063138422,87
+Regression,Ridge Regression - Tuned 2,numeric__historical_mean_violations,Regression coefficient,0.3365643278924929,0.3365643278924929,88
+Regression,Ridge Regression - Tuned 2,numeric__historical_max_score,Regression coefficient,-0.3317827643317249,0.3317827643317249,89
+Regression,Ridge Regression - Tuned 2,numeric__recent_mean_violations,Regression coefficient,0.3316127135605897,0.3316127135605897,90
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Chinese/Cuban,Regression coefficient,0.32817744611860644,0.32817744611860644,91
+Regression,Ridge Regression - Tuned 2,numeric__recent_critical_inspection_rate,Regression coefficient,-0.32456468793805987,0.32456468793805987,92
+Regression,Ridge Regression - Tuned 2,numeric__historical_mean_inspection_gap_days,Regression coefficient,0.3228723663006271,0.3228723663006271,93
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Seafood,Regression coefficient,-0.3159687067639969,0.3159687067639969,94
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Irish,Regression coefficient,-0.2919424574222346,0.2919424574222346,95
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Creole/Cajun,Regression coefficient,-0.29044998090416024,0.29044998090416024,96
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Barbecue,Regression coefficient,-0.2899785300078865,0.2899785300078865,97
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Moroccan,Regression coefficient,-0.28396708376892893,0.28396708376892893,98
+Regression,Ridge Regression - Tuned 2,numeric__historical_documented_violation_rate,Regression coefficient,-0.2789473542888535,0.2789473542888535,99
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Iranian,Regression coefficient,0.27769415792516894,0.27769415792516894,100
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Mediterranean,Regression coefficient,-0.2739969698968689,0.2739969698968689,101
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Compliance Inspection,Regression coefficient,-0.2644725852240578,0.2644725852240578,102
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Continental,Regression coefficient,-0.25710193513507146,0.25710193513507146,103
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Portuguese,Regression coefficient,-0.25287746987678267,0.25287746987678267,104
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_French,Regression coefficient,-0.24944782546168523,0.24944782546168523,105
+Regression,Ridge Regression - Tuned 2,numeric__historical_recurring_violation_codes,Regression coefficient,0.2488805086001307,0.2488805086001307,106
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Eastern European,Regression coefficient,0.24692226142405607,0.24692226142405607,107
+Regression,Ridge Regression - Tuned 2,numeric__historical_inspections_with_violations,Regression coefficient,-0.24671838044664612,0.24671838044664612,108
+Regression,Ridge Regression - Tuned 2,numeric__historical_total_noncritical_violations,Regression coefficient,-0.22877049053652168,0.22877049053652168,109
+Regression,Ridge Regression - Tuned 2,numeric__latest_day_mean_critical_violations,Regression coefficient,-0.2191630334327111,0.2191630334327111,110
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_days_since_previous_inspection,Regression coefficient,-0.2157481848122765,0.2157481848122765,111
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_mean_inspection_gap_days,Regression coefficient,-0.2157481848122765,0.2157481848122765,112
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Hotdogs,Regression coefficient,-0.20953524158317516,0.20953524158317516,113
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_New French,Regression coefficient,0.20908660756680408,0.20908660756680408,114
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Nuts/Confectionary,Regression coefficient,-0.1904140892843774,0.1904140892843774,115
+Regression,Ridge Regression - Tuned 2,numeric__historical_total_unknown_criticality,Regression coefficient,-0.18946657301819628,0.18946657301819628,116
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Australian,Regression coefficient,-0.18041349855887404,0.18041349855887404,117
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Southwestern,Regression coefficient,0.172014777915487,0.172014777915487,118
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_recurring_code_share,Regression coefficient,-0.16806373284574821,0.16806373284574821,119
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_critical_violation_share,Regression coefficient,-0.16806373284574821,0.16806373284574821,120
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Polish,Regression coefficient,-0.1612211877694684,0.1612211877694684,121
+Regression,Ridge Regression - Tuned 2,numeric__latest_day_inspection_count,Regression coefficient,0.15841077054268135,0.15841077054268135,122
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Compliance Inspection,Regression coefficient,0.14343759090491318,0.14343759090491318,123
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Chilean,Regression coefficient,-0.14028985095285615,0.14028985095285615,124
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Czech,Regression coefficient,0.13950547265116325,0.13950547265116325,125
+Regression,Ridge Regression - Tuned 2,numeric__historical_recurring_code_share,Regression coefficient,-0.1366662351784791,0.1366662351784791,126
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Vegan,Regression coefficient,0.13465870580462183,0.13465870580462183,127
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Basque,Regression coefficient,0.12381146805983137,0.12381146805983137,128
+Regression,Ridge Regression - Tuned 2,numeric__latest_day_has_critical_violation,Regression coefficient,0.12288309666627953,0.12288309666627953,129
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Cycle Inspection / Second Compliance Inspection,Regression coefficient,-0.12258598996536649,0.12258598996536649,130
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_recent_score_std,Regression coefficient,-0.12030206902666934,0.12030206902666934,131
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_latest_score_change,Regression coefficient,-0.12030206902666934,0.12030206902666934,132
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_score_std,Regression coefficient,-0.12030206902666934,0.12030206902666934,133
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_previous_score,Regression coefficient,-0.12030206902666934,0.12030206902666934,134
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Initial Inspection,Regression coefficient,-0.1149597883062409,0.1149597883062409,135
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Afghan,Regression coefficient,0.11387199040417069,0.11387199040417069,136
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_German,Regression coefficient,0.11179209960110735,0.11179209960110735,137
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Steakhouse,Regression coefficient,-0.10894146565604412,0.10894146565604412,138
+Regression,Ridge Regression - Tuned 2,numeric__reference_quarter,Regression coefficient,-0.10674528774870526,0.10674528774870526,139
+Regression,Ridge Regression - Tuned 2,numeric__recent_score_std,Regression coefficient,0.10201016193336984,0.10201016193336984,140
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Compliance Inspection,Regression coefficient,0.10084454972129413,0.10084454972129413,141
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Chicken,Regression coefficient,-0.1002311032145851,0.1002311032145851,142
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Indonesian,Regression coefficient,0.09908336562788993,0.09908336562788993,143
+Regression,Ridge Regression - Tuned 2,numeric__reference_weekday,Regression coefficient,-0.09424572056427129,0.09424572056427129,144
+Regression,Ridge Regression - Tuned 2,numeric__latest_day_repeated_code_share,Regression coefficient,-0.08823293870798563,0.08823293870798563,145
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Bakery Products/Desserts,Regression coefficient,0.07949142991288262,0.07949142991288262,146
+Regression,Ridge Regression - Tuned 2,numeric__historical_critical_violation_share,Regression coefficient,-0.07422900752992873,0.07422900752992873,147
+Regression,Ridge Regression - Tuned 2,numeric__reference_month,Regression coefficient,0.06912126623556338,0.06912126623556338,148
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Fruits/Vegetables,Regression coefficient,0.05573016807462453,0.05573016807462453,149
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Lebanese,Regression coefficient,-0.05356247303175822,0.05356247303175822,150
+Regression,Ridge Regression - Tuned 2,numeric__historical_events_per_inspection_day,Regression coefficient,0.053080135328728614,0.053080135328728614,151
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Armenian,Regression coefficient,0.05060540307497146,0.05060540307497146,152
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Cajun,Regression coefficient,-0.050598307544364875,0.050598307544364875,153
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Scandinavian,Regression coefficient,0.05034519393332274,0.05034519393332274,154
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Brazilian,Regression coefficient,0.04889276217813655,0.04889276217813655,155
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Haute Cuisine,Regression coefficient,-0.04841921042477933,0.04841921042477933,156
+Regression,Ridge Regression - Tuned 2,categorical__historical_boro_Brooklyn,Regression coefficient,-0.04798107159276247,0.04798107159276247,157
+Regression,Ridge Regression - Tuned 2,numeric__historical_score_range,Regression coefficient,-0.04485687243400029,0.04485687243400029,158
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Limited Inspection,Regression coefficient,-0.04094273889485761,0.04094273889485761,159
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Calorie Posting / Initial Inspection,Regression coefficient,0.039246582820188614,0.039246582820188614,160
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_latest_day_repeated_code_share,Regression coefficient,0.02955526768726837,0.02955526768726837,161
+Regression,Ridge Regression - Tuned 2,categorical__historical_boro_Staten Island,Regression coefficient,-0.029223343086528665,0.029223343086528665,162
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Turkish,Regression coefficient,-0.025504052059613067,0.025504052059613067,163
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Initial Inspection,Regression coefficient,-0.02475829336266597,0.02475829336266597,164
+Regression,Ridge Regression - Tuned 2,numeric__days_since_latest_score,Regression coefficient,-0.02111554982235863,0.02111554982235863,165
+Regression,Ridge Regression - Tuned 2,numeric__recent_vs_historical_violation_change,Regression coefficient,-0.021112566139406132,0.021112566139406132,166
+Regression,Ridge Regression - Tuned 2,categorical__historical_boro_Bronx,Regression coefficient,0.01695874166988423,0.01695874166988423,167
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Polynesian,Regression coefficient,-0.013617620932690618,0.013617620932690618,168
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Not Listed/Not Applicable,Regression coefficient,0.013438774746634057,0.013438774746634057,169
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Californian,Regression coefficient,-0.012933374475737166,0.012933374475737166,170
+Regression,Ridge Regression - Tuned 2,categorical__historical_cuisine_Ethiopian,Regression coefficient,-0.009542831943115605,0.009542831943115605,171
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Re-inspection,Regression coefficient,-0.0073843786728310865,0.0073843786728310865,172
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_latest_score,Regression coefficient,-0.006330329878701252,0.006330329878701252,173
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_days_since_latest_score,Regression coefficient,-0.006330329878701252,0.006330329878701252,174
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_median_score,Regression coefficient,-0.006330329878701252,0.006330329878701252,175
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_mean_score,Regression coefficient,-0.006330329878701252,0.006330329878701252,176
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_score_range,Regression coefficient,-0.006330329878701252,0.006330329878701252,177
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_max_score,Regression coefficient,-0.006330329878701252,0.006330329878701252,178
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_recent_mean_score,Regression coefficient,-0.006330329878701252,0.006330329878701252,179
+Regression,Ridge Regression - Tuned 2,numeric__missingindicator_historical_min_score,Regression coefficient,-0.006330329878701252,0.006330329878701252,180
+Regression,Ridge Regression - Tuned 2,numeric__historical_inspection_count,Regression coefficient,0.004995966550548243,0.004995966550548243,181
+Regression,Ridge Regression - Tuned 2,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Second Compliance Inspection,Regression coefficient,0.003999180457658165,0.003999180457658165,182
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Donuts,Log-odds coefficient,-0.8520458358726712,0.8520458358726712,1
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Indian,Log-odds coefficient,0.7024741561153901,0.7024741561153901,2
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Other,Log-odds coefficient,-0.6800009860780271,0.6800009860780271,3
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Hamburgers,Log-odds coefficient,-0.6198440697235803,0.6198440697235803,4
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Thai,Log-odds coefficient,0.536595697435926,0.536595697435926,5
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Pakistani,Log-odds coefficient,0.5228484893687048,0.5228484893687048,6
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Bangladeshi,Log-odds coefficient,0.49251864205698775,0.49251864205698775,7
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Asian/Asian Fusion,Log-odds coefficient,0.4901343150348154,0.4901343150348154,8
+Classification,Logistic Regression - Tuned 1,numeric__historical_coverage_days,Log-odds coefficient,-0.48681487716501687,0.48681487716501687,9
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Creole,Log-odds coefficient,0.48560211189889113,0.48560211189889113,10
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Filipino,Log-odds coefficient,0.4643398984601809,0.4643398984601809,11
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Coffee/Tea,Log-odds coefficient,-0.4282068530520284,0.4282068530520284,12
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Multiple inspection types,Log-odds coefficient,-0.40161849773974895,0.40161849773974895,13
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Inter-Agency Task Force / Initial Inspection,Log-odds coefficient,0.3841267943813948,0.3841267943813948,14
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Southeast Asian,Log-odds coefficient,0.3689516468138313,0.3689516468138313,15
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Salads,Log-odds coefficient,-0.36088316578265367,0.36088316578265367,16
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Reopening Inspection,Log-odds coefficient,-0.3501778774856647,0.3501778774856647,17
+Classification,Logistic Regression - Tuned 1,numeric__historical_mean_score,Log-odds coefficient,0.34813292698170895,0.34813292698170895,18
+Classification,Logistic Regression - Tuned 1,numeric__historical_inspection_dates,Log-odds coefficient,0.3321707871826587,0.3321707871826587,19
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Tex-Mex,Log-odds coefficient,-0.3233698722166555,0.3233698722166555,20
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Chinese,Log-odds coefficient,0.31936123537531497,0.31936123537531497,21
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Chinese/Japanese,Log-odds coefficient,0.3174111560369204,0.3174111560369204,22
+Classification,Logistic Regression - Tuned 1,numeric__historical_latest_score_change,Log-odds coefficient,0.3173447748612287,0.3173447748612287,23
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Cycle Inspection / Initial Inspection,Log-odds coefficient,-0.28640016774570165,0.28640016774570165,24
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Caribbean,Log-odds coefficient,0.27992039005814884,0.27992039005814884,25
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Cycle Inspection / Re-inspection,Log-odds coefficient,0.27395962325730094,0.27395962325730094,26
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Re-inspection,Log-odds coefficient,-0.26588757917501954,0.26588757917501954,27
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_African,Log-odds coefficient,0.25920784284104703,0.25920784284104703,28
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Latin American,Log-odds coefficient,0.25896271009312716,0.25896271009312716,29
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Greek,Log-odds coefficient,0.2576793204893595,0.2576793204893595,30
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Frozen Desserts,Log-odds coefficient,-0.25414949670502535,0.25414949670502535,31
+Classification,Logistic Regression - Tuned 1,numeric__historical_previous_score,Log-odds coefficient,0.24976110775544894,0.24976110775544894,32
+Classification,Logistic Regression - Tuned 1,"categorical__historical_cuisine_Juice, Smoothies, Fruit Salads",Log-odds coefficient,-0.24721184691280754,0.24721184691280754,33
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Sandwiches/Salads/Mixed Buffet,Log-odds coefficient,-0.24235603651432852,0.24235603651432852,34
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Bottled Beverages,Log-odds coefficient,-0.24132927861231687,0.24132927861231687,35
+Classification,Logistic Regression - Tuned 1,numeric__historical_latest_score,Log-odds coefficient,-0.2250116757852914,0.2250116757852914,36
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Hawaiian,Log-odds coefficient,-0.22021617431814008,0.22021617431814008,37
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Soups/Salads/Sandwiches,Log-odds coefficient,-0.2201639853970437,0.2201639853970437,38
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Pancakes/Waffles,Log-odds coefficient,-0.2201356469391758,0.2201356469391758,39
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Sandwiches,Log-odds coefficient,-0.2166427993323763,0.2166427993323763,40
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Peruvian,Log-odds coefficient,0.20690123951810624,0.20690123951810624,41
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_American,Log-odds coefficient,-0.2052704458172034,0.2052704458172034,42
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Spanish,Log-odds coefficient,0.19018305416311973,0.19018305416311973,43
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Initial Inspection,Log-odds coefficient,0.18461949582221487,0.18461949582221487,44
+Classification,Logistic Regression - Tuned 1,numeric__latest_day_unique_violation_codes,Log-odds coefficient,-0.1830547335887649,0.1830547335887649,45
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Bagels/Pretzels,Log-odds coefficient,-0.18101050899432813,0.18101050899432813,46
+Classification,Logistic Regression - Tuned 1,numeric__historical_critical_inspection_rate,Log-odds coefficient,0.17667359499988802,0.17667359499988802,47
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_New American,Log-odds coefficient,-0.17221941306637642,0.17221941306637642,48
+Classification,Logistic Regression - Tuned 1,numeric__latest_day_mean_violations,Log-odds coefficient,0.16629275851497735,0.16629275851497735,49
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Cycle Inspection / Compliance Inspection,Log-odds coefficient,0.16616563155516245,0.16616563155516245,50
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Tapas,Log-odds coefficient,-0.1604874001376729,0.1604874001376729,51
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Chinese/Cuban,Log-odds coefficient,0.15653096181608503,0.15653096181608503,52
+Classification,Logistic Regression - Tuned 1,categorical__historical_boro_Manhattan,Log-odds coefficient,-0.15162104877388072,0.15162104877388072,53
+Classification,Logistic Regression - Tuned 1,numeric__historical_unique_violation_codes,Log-odds coefficient,0.15037841812419941,0.15037841812419941,54
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Japanese,Log-odds coefficient,0.14718451335902547,0.14718451335902547,55
+Classification,Logistic Regression - Tuned 1,numeric__historical_total_critical_violations,Log-odds coefficient,0.1453756824023467,0.1453756824023467,56
+Classification,Logistic Regression - Tuned 1,numeric__historical_score_availability,Log-odds coefficient,-0.14406068007157793,0.14406068007157793,57
+Classification,Logistic Regression - Tuned 1,numeric__latest_day_inspection_count,Log-odds coefficient,0.14230706971671733,0.14230706971671733,58
+Classification,Logistic Regression - Tuned 1,numeric__historical_scored_inspection_count,Log-odds coefficient,-0.14154389228672437,0.14154389228672437,59
+Classification,Logistic Regression - Tuned 1,numeric__historical_scored_days,Log-odds coefficient,-0.14154389228672437,0.14154389228672437,60
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Fusion,Log-odds coefficient,0.13899348855035662,0.13899348855035662,61
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Initial Inspection,Log-odds coefficient,-0.13897498178515272,0.13897498178515272,62
+Classification,Logistic Regression - Tuned 1,numeric__historical_min_score,Log-odds coefficient,-0.13893607687356668,0.13893607687356668,63
+Classification,Logistic Regression - Tuned 1,categorical__historical_boro_Staten Island,Log-odds coefficient,0.13423891017903908,0.13423891017903908,64
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Re-inspection,Log-odds coefficient,0.12854447785171985,0.12854447785171985,65
+Classification,Logistic Regression - Tuned 1,numeric__recent_mean_score,Log-odds coefficient,0.11991374183254332,0.11991374183254332,66
+Classification,Logistic Regression - Tuned 1,numeric__recent_critical_inspection_rate,Log-odds coefficient,-0.1188651694546825,0.1188651694546825,67
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_French,Log-odds coefficient,-0.11826408734746083,0.11826408734746083,68
+Classification,Logistic Regression - Tuned 1,numeric__historical_median_score,Log-odds coefficient,-0.11499665974644367,0.11499665974644367,69
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Italian,Log-odds coefficient,-0.11409549180413192,0.11409549180413192,70
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_English,Log-odds coefficient,-0.11196103700181766,0.11196103700181766,71
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Vegetarian,Log-odds coefficient,-0.11191249878302657,0.11191249878302657,72
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Creole/Cajun,Log-odds coefficient,-0.11022622463323875,0.11022622463323875,73
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Nuts/Confectionary,Log-odds coefficient,-0.10907831052315577,0.10907831052315577,74
+Classification,Logistic Regression - Tuned 1,numeric__historical_mean_inspection_gap_days,Log-odds coefficient,0.10878961046487885,0.10878961046487885,75
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Polish,Log-odds coefficient,0.108784828404045,0.108784828404045,76
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Russian,Log-odds coefficient,-0.10804221755101878,0.10804221755101878,77
+Classification,Logistic Regression - Tuned 1,categorical__historical_boro_Brooklyn,Log-odds coefficient,-0.10459018833696992,0.10459018833696992,78
+Classification,Logistic Regression - Tuned 1,numeric__historical_inspections_with_violations,Log-odds coefficient,-0.10387688086206238,0.10387688086206238,79
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Barbecue,Log-odds coefficient,0.10004547441450522,0.10004547441450522,80
+Classification,Logistic Regression - Tuned 1,numeric__latest_day_repeated_violation_codes,Log-odds coefficient,0.09861291005674319,0.09861291005674319,81
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Cajun,Log-odds coefficient,-0.09707552516626532,0.09707552516626532,82
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Hotdogs/Pretzels,Log-odds coefficient,-0.09512559898994359,0.09512559898994359,83
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Initial Inspection,Log-odds coefficient,0.09141544480294117,0.09141544480294117,84
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Portuguese,Log-odds coefficient,-0.08473193148732944,0.08473193148732944,85
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Ethiopian,Log-odds coefficient,-0.08447650095647746,0.08447650095647746,86
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Korean,Log-odds coefficient,0.07850375563036013,0.07850375563036013,87
+Classification,Logistic Regression - Tuned 1,numeric__recent_mean_critical_violations,Log-odds coefficient,-0.07658371855581353,0.07658371855581353,88
+Classification,Logistic Regression - Tuned 1,numeric__historical_mean_critical_violations,Log-odds coefficient,0.07457022107186352,0.07457022107186352,89
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Scandinavian,Log-odds coefficient,0.07417483962658646,0.07417483962658646,90
+Classification,Logistic Regression - Tuned 1,categorical__historical_boro_Queens,Log-odds coefficient,-0.07269888134968544,0.07269888134968544,91
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Soups,Log-odds coefficient,-0.07254991102904733,0.07254991102904733,92
+Classification,Logistic Regression - Tuned 1,numeric__historical_max_score,Log-odds coefficient,-0.07230191252907579,0.07230191252907579,93
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Brazilian,Log-odds coefficient,-0.07219162389525038,0.07219162389525038,94
+Classification,Logistic Regression - Tuned 1,numeric__historical_total_noncritical_violations,Log-odds coefficient,-0.07150447712246544,0.07150447712246544,95
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Mexican,Log-odds coefficient,0.07031918864135572,0.07031918864135572,96
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Moroccan,Log-odds coefficient,-0.06980648901268427,0.06980648901268427,97
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Hotdogs,Log-odds coefficient,-0.06914797080574164,0.06914797080574164,98
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Fruits/Vegetables,Log-odds coefficient,0.06900446621392695,0.06900446621392695,99
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Soul Food,Log-odds coefficient,0.06641990614675289,0.06641990614675289,100
+Classification,Logistic Regression - Tuned 1,numeric__recent_score_std,Log-odds coefficient,-0.06605160924547396,0.06605160924547396,101
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Steakhouse,Log-odds coefficient,-0.06499083205817872,0.06499083205817872,102
+Classification,Logistic Regression - Tuned 1,numeric__historical_events_per_inspection_day,Log-odds coefficient,-0.06370288288249956,0.06370288288249956,103
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_mean_inspection_gap_days,Log-odds coefficient,-0.06195436537966574,0.06195436537966574,104
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_days_since_previous_inspection,Log-odds coefficient,-0.06195436537966574,0.06195436537966574,105
+Classification,Logistic Regression - Tuned 1,numeric__historical_inspection_count,Log-odds coefficient,0.05889345764202391,0.05889345764202391,106
+Classification,Logistic Regression - Tuned 1,numeric__historical_total_violations,Log-odds coefficient,0.057538864188603184,0.057538864188603184,107
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Afghan,Log-odds coefficient,0.05192316567912861,0.05192316567912861,108
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Jewish/Kosher,Log-odds coefficient,0.05149026030127672,0.05149026030127672,109
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Bakery Products/Desserts,Log-odds coefficient,-0.05050914707766988,0.05050914707766988,110
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Chicken,Log-odds coefficient,-0.050000719273336346,0.050000719273336346,111
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_German,Log-odds coefficient,-0.04944861013282972,0.04944861013282972,112
+Classification,Logistic Regression - Tuned 1,numeric__recent_mean_violations,Log-odds coefficient,0.04558979871143211,0.04558979871143211,113
+Classification,Logistic Regression - Tuned 1,numeric__historical_score_std,Log-odds coefficient,-0.045348963393579994,0.045348963393579994,114
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Australian,Log-odds coefficient,-0.04500594300794343,0.04500594300794343,115
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Turkish,Log-odds coefficient,0.04469872293689637,0.04469872293689637,116
+Classification,Logistic Regression - Tuned 1,numeric__historical_mean_violations,Log-odds coefficient,0.044515232192355016,0.044515232192355016,117
+Classification,Logistic Regression - Tuned 1,categorical__historical_boro_Bronx,Log-odds coefficient,0.043772510866267364,0.043772510866267364,118
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Re-inspection,Log-odds coefficient,0.04311075426192374,0.04311075426192374,119
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Egyptian,Log-odds coefficient,0.04300332497915672,0.04300332497915672,120
+Classification,Logistic Regression - Tuned 1,numeric__latest_day_mean_critical_violations,Log-odds coefficient,-0.039988133356256624,0.039988133356256624,121
+Classification,Logistic Regression - Tuned 1,numeric__historical_inspections_with_critical,Log-odds coefficient,-0.03932241684893567,0.03932241684893567,122
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_New French,Log-odds coefficient,-0.037241878462376345,0.037241878462376345,123
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Compliance Inspection,Log-odds coefficient,0.034129387230771045,0.034129387230771045,124
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Continental,Log-odds coefficient,0.03350261025946021,0.03350261025946021,125
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Vegan,Log-odds coefficient,0.03217428678935366,0.03217428678935366,126
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Southwestern,Log-odds coefficient,0.02780608140233179,0.02780608140233179,127
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Czech,Log-odds coefficient,0.027254546396057962,0.027254546396057962,128
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Compliance Inspection,Log-odds coefficient,0.026397852711107332,0.026397852711107332,129
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Indonesian,Log-odds coefficient,-0.025356014468484636,0.025356014468484636,130
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Administrative Miscellaneous / Re-inspection,Log-odds coefficient,-0.02395246617641416,0.02395246617641416,131
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Limited Inspection,Log-odds coefficient,-0.02242050780363914,0.02242050780363914,132
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Pizza,Log-odds coefficient,-0.02063921598850957,0.02063921598850957,133
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Iranian,Log-odds coefficient,0.02057994949441085,0.02057994949441085,134
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Californian,Log-odds coefficient,0.020073631072165195,0.020073631072165195,135
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Smoke-Free Air Act / Initial Inspection,Log-odds coefficient,-0.020001531436163917,0.020001531436163917,136
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Not Listed/Not Applicable,Log-odds coefficient,-0.019717248883135023,0.019717248883135023,137
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Armenian,Log-odds coefficient,-0.019307079154013942,0.019307079154013942,138
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Lebanese,Log-odds coefficient,-0.01881791292696673,0.01881791292696673,139
+Classification,Logistic Regression - Tuned 1,numeric__latest_day_repeated_code_share,Log-odds coefficient,-0.018681681941727295,0.018681681941727295,140
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_critical_violation_share,Log-odds coefficient,-0.01867591722071021,0.01867591722071021,141
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_recurring_code_share,Log-odds coefficient,-0.01867591722071021,0.01867591722071021,142
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Haute Cuisine,Log-odds coefficient,-0.017865783807432443,0.017865783807432443,143
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_latest_day_repeated_code_share,Log-odds coefficient,0.01697646167782721,0.01697646167782721,144
+Classification,Logistic Regression - Tuned 1,numeric__historical_recurring_code_share,Log-odds coefficient,0.016972870125512168,0.016972870125512168,145
+Classification,Logistic Regression - Tuned 1,numeric__days_since_previous_inspection,Log-odds coefficient,0.016801822600129655,0.016801822600129655,146
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Polynesian,Log-odds coefficient,-0.016376267450563302,0.016376267450563302,147
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Irish,Log-odds coefficient,0.015827120570811936,0.015827120570811936,148
+Classification,Logistic Regression - Tuned 1,numeric__historical_total_unknown_criticality,Log-odds coefficient,-0.015818536265446007,0.015818536265446007,149
+Classification,Logistic Regression - Tuned 1,numeric__historical_recurring_violation_codes,Log-odds coefficient,0.01536890297194981,0.01536890297194981,150
+Classification,Logistic Regression - Tuned 1,numeric__historical_critical_violation_share,Log-odds coefficient,0.014531975925954354,0.014531975925954354,151
+Classification,Logistic Regression - Tuned 1,numeric__days_since_latest_score,Log-odds coefficient,0.014483918226444324,0.014483918226444324,152
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Chilean,Log-odds coefficient,0.014109447644969767,0.014109447644969767,153
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Calorie Posting / Initial Inspection,Log-odds coefficient,0.013965396061951456,0.013965396061951456,154
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Basque,Log-odds coefficient,0.013398152948657302,0.013398152948657302,155
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Mediterranean,Log-odds coefficient,-0.012316609935501079,0.012316609935501079,156
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Operational) / Second Compliance Inspection,Log-odds coefficient,-0.012180326813847262,0.012180326813847262,157
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Cycle Inspection / Reopening Inspection,Log-odds coefficient,0.011907834911928003,0.011907834911928003,158
+Classification,Logistic Regression - Tuned 1,numeric__recent_vs_historical_violation_change,Log-odds coefficient,0.00925232872031278,0.00925232872031278,159
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Pre-permit (Non-operational) / Compliance Inspection,Log-odds coefficient,0.00888951669817448,0.00888951669817448,160
+Classification,Logistic Regression - Tuned 1,numeric__historical_documented_violation_rate,Log-odds coefficient,-0.00772011824934234,0.00772011824934234,161
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Middle Eastern,Log-odds coefficient,0.0076873147465112875,0.0076873147465112875,162
+Classification,Logistic Regression - Tuned 1,numeric__historical_score_range,Log-odds coefficient,0.006597913118741438,0.006597913118741438,163
+Classification,Logistic Regression - Tuned 1,numeric__latest_day_has_critical_violation,Log-odds coefficient,0.006134547504149988,0.006134547504149988,164
+Classification,Logistic Regression - Tuned 1,numeric__reference_weekday,Log-odds coefficient,-0.0047431608609058646,0.0047431608609058646,165
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_recent_score_std,Log-odds coefficient,-0.003877926741028051,0.003877926741028051,166
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_previous_score,Log-odds coefficient,-0.003877926741028051,0.003877926741028051,167
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_score_std,Log-odds coefficient,-0.003877926741028051,0.003877926741028051,168
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_latest_score_change,Log-odds coefficient,-0.003877926741028051,0.003877926741028051,169
+Classification,Logistic Regression - Tuned 1,categorical__historical_latest_inspection_type_Cycle Inspection / Second Compliance Inspection,Log-odds coefficient,0.003483029199524048,0.003483029199524048,170
+Classification,Logistic Regression - Tuned 1,numeric__reference_month,Log-odds coefficient,0.003149964204785273,0.003149964204785273,171
+Classification,Logistic Regression - Tuned 1,numeric__reference_quarter,Log-odds coefficient,-0.0030227638689190703,0.0030227638689190703,172
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Seafood,Log-odds coefficient,0.0024506836147207417,0.0024506836147207417,173
+Classification,Logistic Regression - Tuned 1,categorical__historical_cuisine_Eastern European,Log-odds coefficient,0.0018911722718926557,0.0018911722718926557,174
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_mean_score,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,175
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_days_since_latest_score,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,176
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_latest_score,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,177
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_score_range,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,178
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_median_score,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,179
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_min_score,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,180
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_recent_mean_score,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,181
+Classification,Logistic Regression - Tuned 1,numeric__missingindicator_historical_max_score,Log-odds coefficient,-0.001260604951408013,0.001260604951408013,182

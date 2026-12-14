@@ -1,3 +1,4 @@
 selected_model,reference_baseline,baseline_MAE,selected_MAE,absolute_MAE_improvement,relative_MAE_improvement_pct
-Histogram Gradient Boosting - Tuned 1,Median Baseline,10.140526976160603,9.240248867900577,0.9002781082600251,8.878020938916604
-Histogram Gradient Boosting - Tuned 1,Historical Score Baseline,18.986198243412797,9.240248867900577,9.74594937551222,51.3317582096434
+Historical Inspection-Type Median Baseline,Median Baseline,9.715657874676017,9.632032322000304,0.08362555267571281,0.8607296979207538
+Historical Inspection-Type Median Baseline,Historical Score Baseline,12.576917212989786,9.632032322000304,2.9448848909894814,23.41499781797024
+Historical Inspection-Type Median Baseline,Historical Inspection-Type Median Baseline,9.632032322000304,9.632032322000304,0.0,0.0

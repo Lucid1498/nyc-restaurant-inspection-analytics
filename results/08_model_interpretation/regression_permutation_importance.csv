@@ -1,53 +1,53 @@
 feature,importance_mean,importance_std,importance_min,importance_max,feature_group,task,model,importance_rank
-historical_cuisine,0.3409863953750619,0.05888904398655712,0.2636204930259751,0.4252274260429072,Historical categorical characteristics,Regression,Histogram Gradient Boosting - Tuned 1,1
-historical_latest_inspection_type,0.14124627314544042,0.02969255010695244,0.09325151669690257,0.1740278153861592,Historical categorical characteristics,Regression,Histogram Gradient Boosting - Tuned 1,2
-historical_total_critical_violations,0.1348162871417415,0.020455992045867767,0.0999638684637354,0.1560201299540207,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,3
-historical_coverage_days,0.13147583374596117,0.04334384531546864,0.07687572575648716,0.19415488205812004,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,4
-historical_previous_score,0.12767787655549334,0.02323686335668087,0.09805275179042994,0.16382197944118104,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,5
-historical_mean_critical_violations,0.10608803748885406,0.005989373322498925,0.09842538432696912,0.11574357185970285,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,6
-historical_mean_violations,0.0832896781406923,0.019002830423837602,0.05971481667868872,0.11640059046331608,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,7
-historical_mean_inspection_gap_days,0.08076443747096569,0.015910139602431816,0.05564441399515019,0.10339765288667557,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,8
-recent_mean_score,0.04036572264856701,0.02622776971547496,0.01501844770734806,0.08316977481866061,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,9
-historical_min_score,0.028492156587935823,0.011721296843534583,0.011918074442462512,0.04585844070235012,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,10
-historical_median_score,0.02836063699662894,0.0048270227754211,0.022928554670436085,0.03590615891151572,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,11
-historical_inspections_with_critical,0.02769357740560636,0.01759082122094896,0.0056164230623743094,0.05830053650724487,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,12
-historical_mean_score,0.02595148009666417,0.013756658077737734,0.012214907631760141,0.04795052651581777,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,13
-historical_boro,0.025061875526623468,0.013805664890373088,-0.0016370703882131465,0.03578176492884921,Historical categorical characteristics,Regression,Histogram Gradient Boosting - Tuned 1,14
-historical_documented_violation_rate,0.02040363598728092,0.005214014029194197,0.010959270432667978,0.02581887279564299,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,15
-days_since_latest_score,0.019558821607160583,0.007974381390913759,0.010759025832625113,0.03345560324939356,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,16
-recent_score_std,0.018718327080044617,0.00998489993731312,0.0016624477261277804,0.03074309632040162,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,17
-latest_day_mean_critical_violations,0.01764641277625607,0.009369453613656348,0.0036880944614665623,0.030422603146044835,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,18
-days_since_previous_inspection,0.01760690437107577,0.006466112425644302,0.010717274820443379,0.0288126263755224,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,19
-latest_day_mean_violations,0.015602553240062277,0.006343589867079467,0.003606597129085287,0.02079222374795897,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,20
-historical_latest_score,0.015177844265987516,0.010292898370377243,-0.0003380537323405264,0.03111592121220319,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,21
-latest_day_repeated_code_share,0.014215465012641103,0.01323962715627846,-0.006133475943189026,0.03550246177126404,Historical violation recurrence,Regression,Histogram Gradient Boosting - Tuned 1,22
-reference_weekday,0.013286911275974233,0.005491464303521206,0.0046769366232322085,0.02046437649280186,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,23
-latest_day_repeated_violation_codes,0.013187160618822347,0.010251545523721711,0.00022243607443606095,0.029747568763585974,Historical violation recurrence,Regression,Histogram Gradient Boosting - Tuned 1,24
-historical_score_availability,0.01257345318926113,0.008681289043714418,-0.0019666607748369813,0.02508153494236076,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,25
-historical_score_std,0.010005774041219695,0.0006417138410907472,0.009296872087970698,0.011119216052952297,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,26
-historical_unique_violation_codes,0.009915125828584693,0.010155800988721571,-0.00281234930720764,0.026187768801003486,Historical violation recurrence,Regression,Histogram Gradient Boosting - Tuned 1,27
-historical_max_score,0.007966059885945499,0.017947225529113677,-0.013397043782022777,0.0320245354266504,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,28
-recent_critical_inspection_rate,0.005644085129657128,0.004172838883280173,-0.000813955228263552,0.010207836747969878,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,29
-historical_inspection_count,0.005602867177480065,0.010155958202633715,-0.005626119887063297,0.018979951737259526,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,30
-historical_score_range,0.005583277149332488,0.008802403717573022,-0.007818956882820416,0.018367429162854165,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,31
-historical_critical_violation_share,0.002581755098714922,0.005176676638353522,-0.0015058380267607419,0.012713420222006278,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,32
-historical_scored_inspection_count,0.0025187483176221546,0.0018607237732968947,0.0002213695935697757,0.005912707152706531,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,33
-reference_month,0.0017268551635293504,0.0046652077795761365,-0.0025917745218837496,0.010681468951169393,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,34
-historical_inspections_with_violations,0.000841984028889442,0.003632527325111431,-0.005513123193171765,0.0043696657423879515,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,35
-historical_events_per_inspection_day,0.00014515976903339833,0.003224930785440416,-0.003256749761524347,0.004466902631200753,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,36
-historical_scored_days,0.0,0.0,0.0,0.0,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,37
-latest_day_has_critical_violation,0.0,0.0,0.0,0.0,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,38
-latest_day_inspection_count,0.0,0.0,0.0,0.0,Historical inspection context,Regression,Histogram Gradient Boosting - Tuned 1,39
-reference_quarter,0.0,0.0,0.0,0.0,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,40
-historical_inspection_dates,-0.0016032371693217584,0.0010944668780905069,-0.0029497185791012015,-5.0122131767693645e-05,Historical inspection activity,Regression,Histogram Gradient Boosting - Tuned 1,41
-recent_mean_violations,-0.0016464653825181586,0.005071055069067992,-0.011112970785260856,0.003191638969115118,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,42
-historical_recurring_violation_codes,-0.004406935995448081,0.003941547275746894,-0.009590859167795784,0.0010660961129058677,Historical violation recurrence,Regression,Histogram Gradient Boosting - Tuned 1,43
-recent_vs_historical_violation_change,-0.005818032945185436,0.00986207631788163,-0.02501263729333658,0.00303634913288775,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,44
-latest_day_unique_violation_codes,-0.0067164985989343505,0.006427215003629146,-0.019186314573858,-0.0016051597782347216,Historical violation recurrence,Regression,Histogram Gradient Boosting - Tuned 1,45
-historical_critical_inspection_rate,-0.0070472324335145945,0.0050950549856939985,-0.010997869785631664,0.0029367119525218754,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,46
-historical_latest_score_change,-0.007521064786246612,0.007895378758543719,-0.017041272215150727,0.006741647201545575,Historical scores,Regression,Histogram Gradient Boosting - Tuned 1,47
-historical_total_unknown_criticality,-0.012677124686954144,0.009063460348570017,-0.029416931679035585,-0.004198462703820738,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,48
-recent_mean_critical_violations,-0.013378830295398814,0.010439465182081002,-0.027450224002594226,-0.0028295538618650085,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,49
-historical_recurring_code_share,-0.01401883013940015,0.011891684722437299,-0.0310472625904179,0.005722572116198421,Historical violation recurrence,Regression,Histogram Gradient Boosting - Tuned 1,50
-historical_total_violations,-0.014800179918697153,0.009979414288093867,-0.02701668729587503,-0.004464413609035489,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,51
-historical_total_noncritical_violations,-0.017805363108672267,0.02438382489085086,-0.048131827468303356,0.02155932934777738,Historical violations,Regression,Histogram Gradient Boosting - Tuned 1,52
+historical_inspection_dates,0.7003818943003643,0.05602442690990129,0.6430721931759216,0.7906811295112472,Historical inspection activity,Regression,Ridge Regression - Tuned 2,1
+historical_coverage_days,0.3438684774775858,0.043980642056497134,0.2804093201582951,0.39216853459447876,Historical inspection activity,Regression,Ridge Regression - Tuned 2,2
+historical_cuisine,0.2630133353991969,0.030066071008103174,0.2356353867949661,0.31970954291703535,Historical categorical characteristics,Regression,Ridge Regression - Tuned 2,3
+historical_total_critical_violations,0.24416113776700107,0.03780441505416633,0.19383429478256708,0.30180576479727783,Historical violations,Regression,Ridge Regression - Tuned 2,4
+historical_latest_score_change,0.2400718610513664,0.013650258975131214,0.21692542190595887,0.2540034043236403,Historical scores,Regression,Ridge Regression - Tuned 2,5
+historical_previous_score,0.2084884143354099,0.021945755313357556,0.17570617530076582,0.23414200747244251,Historical scores,Regression,Ridge Regression - Tuned 2,6
+historical_mean_score,0.16891621548602204,0.011739283925899319,0.14855232880604063,0.18251389207516233,Historical scores,Regression,Ridge Regression - Tuned 2,7
+historical_latest_inspection_type,0.16016391350545725,0.010143641863088443,0.1438225941454352,0.17394776410263546,Historical categorical characteristics,Regression,Ridge Regression - Tuned 2,8
+recent_mean_score,0.12457179739823196,0.012866790456110447,0.10174238953722181,0.13669744834911413,Historical scores,Regression,Ridge Regression - Tuned 2,9
+historical_total_violations,0.08810416223298603,0.015752237055481916,0.06545456035728314,0.10670522049735531,Historical violations,Regression,Ridge Regression - Tuned 2,10
+historical_mean_critical_violations,0.07964504739039917,0.011915104517212956,0.06174832212153447,0.09576878724852733,Historical violations,Regression,Ridge Regression - Tuned 2,11
+historical_scored_days,0.07309860204900076,0.026793061964008692,0.04083434948434572,0.107112754023861,Historical scores,Regression,Ridge Regression - Tuned 2,12
+historical_scored_inspection_count,0.07309860204900076,0.026793061964008692,0.04083434948434572,0.107112754023861,Historical scores,Regression,Ridge Regression - Tuned 2,13
+latest_day_repeated_violation_codes,0.06650488722951486,0.009814160324555005,0.04790674597785305,0.07419176935495386,Historical violation recurrence,Regression,Ridge Regression - Tuned 2,14
+historical_latest_score,0.053211656448005226,0.008691423435762182,0.03864908023814273,0.06403605064529927,Historical scores,Regression,Ridge Regression - Tuned 2,15
+historical_critical_inspection_rate,0.045184026331845574,0.011267968800472834,0.03132929986066557,0.06210562084785387,Historical violations,Regression,Ridge Regression - Tuned 2,16
+historical_unique_violation_codes,0.042685046634671764,0.00872488631674086,0.029419843388751588,0.053927126184008856,Historical violation recurrence,Regression,Ridge Regression - Tuned 2,17
+historical_score_availability,0.03738371313495605,0.007313188908073659,0.02891852853689514,0.0476669013568074,Historical scores,Regression,Ridge Regression - Tuned 2,18
+latest_day_unique_violation_codes,0.03518211430809508,0.006549302244001245,0.02790581303892381,0.043920089787532035,Historical violation recurrence,Regression,Ridge Regression - Tuned 2,19
+historical_recurring_violation_codes,0.03134939903768732,0.00803430472090475,0.019481786521431843,0.04131607952149885,Historical violation recurrence,Regression,Ridge Regression - Tuned 2,20
+days_since_previous_inspection,0.024329246189387633,0.005179109852293582,0.016302964171885037,0.030298123544572064,Historical inspection activity,Regression,Ridge Regression - Tuned 2,21
+latest_day_mean_violations,0.023540401548599377,0.00442331905744931,0.01699146904896054,0.028786988705734373,Historical violations,Regression,Ridge Regression - Tuned 2,22
+recent_mean_violations,0.020923768899626084,0.004316671624562074,0.016329152233193867,0.028271441270389275,Historical violations,Regression,Ridge Regression - Tuned 2,23
+historical_mean_violations,0.01993986623223769,0.002997968630211609,0.016660911259485545,0.025040124642309536,Historical violations,Regression,Ridge Regression - Tuned 2,24
+historical_mean_inspection_gap_days,0.019914004778287264,0.0040091358013556845,0.014194487935965228,0.025501386328198095,Historical inspection activity,Regression,Ridge Regression - Tuned 2,25
+historical_boro,0.014247051392871057,0.005751545545357722,0.008001792570382804,0.023452338086997315,Historical categorical characteristics,Regression,Ridge Regression - Tuned 2,26
+historical_score_std,0.012662909272654944,0.0054654287069483215,0.0029239178796132137,0.01893197456265483,Historical scores,Regression,Ridge Regression - Tuned 2,27
+recent_critical_inspection_rate,0.011573656269983346,0.004776690691781737,0.0026350328723179217,0.016209687552196428,Historical violations,Regression,Ridge Regression - Tuned 2,28
+historical_documented_violation_rate,0.0105508976688661,0.004834014196526163,0.003871408597682091,0.016320294108554734,Historical violations,Regression,Ridge Regression - Tuned 2,29
+recent_score_std,0.009288013353669555,0.0032473806369548185,0.006327810717424498,0.014579068901358738,Historical scores,Regression,Ridge Regression - Tuned 2,30
+historical_total_unknown_criticality,0.007131918634023293,0.0044378893494687,0.0020925267050895258,0.014160809973342126,Historical violations,Regression,Ridge Regression - Tuned 2,31
+latest_day_inspection_count,0.005007057402582759,0.0018869284646288642,0.0019666601660208727,0.007929620640299007,Historical inspection context,Regression,Ridge Regression - Tuned 2,32
+reference_quarter,0.0025502694549153658,0.001106366773274819,0.0005951325712185707,0.00371496266013871,Historical inspection activity,Regression,Ridge Regression - Tuned 2,33
+latest_day_has_critical_violation,0.0020878425699695667,0.0027904867736299435,-0.0017073613250602193,0.00556830612404724,Historical violations,Regression,Ridge Regression - Tuned 2,34
+reference_weekday,0.002033156432968397,0.0012824554408164559,0.0004886817513849451,0.003836685433082465,Historical inspection activity,Regression,Ridge Regression - Tuned 2,35
+latest_day_mean_critical_violations,0.0019430791366744416,0.003534536520523226,-0.004028386791366856,0.006371349903092849,Historical violations,Regression,Ridge Regression - Tuned 2,36
+recent_mean_critical_violations,0.0018827441660487665,0.009874396447081145,-0.012084132406032566,0.017975902711336644,Historical violations,Regression,Ridge Regression - Tuned 2,37
+historical_inspections_with_critical,0.0018132833296789386,0.012647662568713984,-0.011854074508306667,0.024813939201621338,Historical violations,Regression,Ridge Regression - Tuned 2,38
+historical_inspection_count,0.00034989218495695695,0.0001751193155159242,0.00011700989044705068,0.0005703655808062535,Historical inspection activity,Regression,Ridge Regression - Tuned 2,39
+historical_critical_violation_share,0.00024747972163474685,0.0031592534015284185,-0.0056026878682597925,0.0030877509207947185,Historical violations,Regression,Ridge Regression - Tuned 2,40
+historical_events_per_inspection_day,-0.00011824370237185633,0.0007040017864257421,-0.0010981472553464044,0.0008344696691917619,Historical inspection activity,Regression,Ridge Regression - Tuned 2,41
+recent_vs_historical_violation_change,-0.0003986382911982389,0.000661042548853194,-0.001304787102156979,0.0003502967367179366,Historical violations,Regression,Ridge Regression - Tuned 2,42
+days_since_latest_score,-0.0011893025881054343,0.0002823170992273778,-0.0014685375457013095,-0.0006813965746115258,Historical scores,Regression,Ridge Regression - Tuned 2,43
+reference_month,-0.0014770555990097022,0.0010192070151580348,-0.0024493313538709316,0.0004424573979306956,Historical inspection activity,Regression,Ridge Regression - Tuned 2,44
+historical_min_score,-0.0024047221865107103,0.006062296560880108,-0.009252537143671802,0.00716291935726332,Historical scores,Regression,Ridge Regression - Tuned 2,45
+historical_score_range,-0.002450592770593829,0.001058716165005629,-0.003944159683465287,-0.0013584864812727915,Historical scores,Regression,Ridge Regression - Tuned 2,46
+historical_total_noncritical_violations,-0.0032351985992040257,0.004366134221092632,-0.009940136579276171,0.0030360250747030193,Historical violations,Regression,Ridge Regression - Tuned 2,47
+latest_day_repeated_code_share,-0.0041850485320068746,0.0024406555027475757,-0.007265965177728262,-0.00011288257999808593,Historical violation recurrence,Regression,Ridge Regression - Tuned 2,48
+historical_recurring_code_share,-0.004250926122392329,0.0022009321359518683,-0.00719109394335149,-0.0011397048494288242,Historical violation recurrence,Regression,Ridge Regression - Tuned 2,49
+historical_inspections_with_violations,-0.0066722413134630894,0.007967341557459373,-0.01684083015508442,0.004850533062361606,Historical violations,Regression,Ridge Regression - Tuned 2,50
+historical_median_score,-0.008033724047227863,0.005185642571993886,-0.015266777816195898,-0.00018316592211498062,Historical scores,Regression,Ridge Regression - Tuned 2,51
+historical_max_score,-0.011541495352524933,0.00702320303363174,-0.019432729327338194,-0.0012272912883197762,Historical scores,Regression,Ridge Regression - Tuned 2,52

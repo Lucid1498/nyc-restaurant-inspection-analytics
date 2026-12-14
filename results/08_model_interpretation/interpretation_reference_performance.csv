@@ -1,3 +1,3 @@
 task,model,metric,reference_performance,observations
-Regression,Histogram Gradient Boosting - Tuned 1,MAE,9.240248867900576,797
-Classification,Random Forest,F1,0.6259541984732825,797
+Regression,Ridge Regression - Tuned 2,MAE,9.299620226126438,3000
+Classification,Logistic Regression - Tuned 1,F1,0.5978934324659232,3000

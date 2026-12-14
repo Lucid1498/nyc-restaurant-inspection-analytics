@@ -1,4 +1,4 @@
 comparison,shared_restaurants,evaluation_restaurants,shared_restaurant_pct,previously_unrepresented_restaurants
-Training and validation,465,626,74.28115015974441,161
-Training and test,501,780,64.23076923076924,279
-Training or validation and test,510,780,65.38461538461539,270
+Training and validation,4512,6029,74.83828163874607,1517
+Training and test,3811,5946,64.09350824083417,2135
+Training or validation and test,4179,5946,70.28254288597377,1767

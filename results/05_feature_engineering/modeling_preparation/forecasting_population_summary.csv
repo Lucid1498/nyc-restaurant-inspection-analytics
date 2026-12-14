@@ -1,0 +1,4 @@
+partition,observations,unique_restaurants,carried_forward_observations,carried_forward_pct,median_history_age_days,90th_percentile_history_age_days,median_forecast_horizon_days,median_original_inspection_interval_days
+Training,30784,17539,0,0.0,0.0,0.0,363.0,363.0
+Validation,6464,6029,5832,90.22277227722772,262.5,477.0,63.0,336.5
+Test,6559,5946,5762,87.84875743253545,322.0,591.0,62.0,384.0

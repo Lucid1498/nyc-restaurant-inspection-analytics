@@ -1,12 +1,35 @@
 {
     "random_state": 42,
+    "temporal_split_method": "fixed_cutoff_forecasting",
     "requested_partition_fractions": {
         "training": 0.7,
         "validation": 0.15,
         "test": 0.15
     },
+    "partition_fraction_note": "Original design fractions retained for documentation. Actual partition membership is determined by fixed chronological boundaries and prediction-date validity.",
     "validation_start_date": "2025-01-15T00:00:00",
     "test_start_date": "2025-06-12T00:00:00",
+    "actual_partition_counts": {
+        "training": 30784,
+        "validation": 6464,
+        "test": 6559,
+        "excluded": 195,
+        "total_eligible": 44002
+    },
+    "prediction_date_definition": "Later of the historical reference date and the applicable model availability boundary for validation and test observations. Training prediction dates equal historical reference dates.",
+    "prediction_metadata_columns": [
+        "prediction_date",
+        "history_age_days",
+        "forecast_horizon_days",
+        "is_carried_forward"
+    ],
+    "historical_information_carried_forward": true,
+    "boundary_day_outcomes_excluded": true,
+    "history_age_used_as_predictor": false,
+    "forecast_horizon_used_as_predictor": false,
+    "historical_predictors_updated_at_prediction_date": false,
+    "temporal_integrity_requirement": "Historical reference date must precede or equal the prediction date, and the prediction date must strictly precede the target inspection date.",
+    "model_availability_requirement": "All outcomes used for model fitting must precede the corresponding evaluation prediction dates.",
     "regression_target": "target_score",
     "classification_target": "target_unfavorable",
     "unfavorable_score_threshold": 14,

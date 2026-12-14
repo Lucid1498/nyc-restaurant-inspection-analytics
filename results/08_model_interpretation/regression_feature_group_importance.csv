@@ -1,7 +1,7 @@
 task,model,feature_group,feature_count,importance_mean,importance_std,importance_min,importance_max
-Regression,Histogram Gradient Boosting - Tuned 1,Historical violations,18,0.4653772037135141,0.0263798283609733,0.4397869453140686,0.5134840849736957
-Regression,Histogram Gradient Boosting - Tuned 1,Historical categorical characteristics,3,0.4613806836264153,0.03729680915416779,0.4119896530784075,0.5140072344211308
-Regression,Histogram Gradient Boosting - Tuned 1,Historical scores,15,0.4497894394056427,0.012182820028618466,0.4339857834453831,0.4704018142138846
-Regression,Histogram Gradient Boosting - Tuned 1,Historical inspection activity,9,0.1596232714345689,0.06570062758193043,0.0744286874144624,0.25353160865508784
-Regression,Histogram Gradient Boosting - Tuned 1,Historical inspection context,1,0.0,0.0,0.0,0.0
-Regression,Histogram Gradient Boosting - Tuned 1,Historical violation recurrence,6,-0.028698869208450262,0.02101883544405522,-0.05711017187892864,-0.004034777534357659
+Regression,Ridge Regression - Tuned 2,Historical violations,18,0.46765390249454447,0.02506900086779065,0.42394413537295605,0.4907164003668125
+Regression,Ridge Regression - Tuned 2,Historical categorical characteristics,3,0.4177462966032923,0.03112576232916459,0.36340490643955015,0.4539430725961271
+Regression,Ridge Regression - Tuned 2,Historical scores,15,0.3425023677463429,0.029196656283509006,0.31360526145566325,0.38373656863316263
+Regression,Ridge Regression - Tuned 2,Historical inspection activity,9,0.13839359288056094,0.0098336549988674,0.1287500815012219,0.15606203141602748
+Regression,Ridge Regression - Tuned 2,Historical violation recurrence,6,0.09729373048790606,0.003910552117790005,0.09115325389085882,0.10103246236124974
+Regression,Ridge Regression - Tuned 2,Historical inspection context,1,0.006093917419726225,0.002058536083141388,0.0033946117635554884,0.009003933219691618
