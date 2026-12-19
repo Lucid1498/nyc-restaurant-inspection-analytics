@@ -7,3 +7,5 @@ requests==2.34.2
 scipy==1.18.1
 pyarrow==26.0.1
 ipykernel==7.4.0
+joblib==1.6.0
+ipython==9.19.1

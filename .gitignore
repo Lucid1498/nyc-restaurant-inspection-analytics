@@ -32,3 +32,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# Locally generated fitted model artifacts
+/artifacts/models/
