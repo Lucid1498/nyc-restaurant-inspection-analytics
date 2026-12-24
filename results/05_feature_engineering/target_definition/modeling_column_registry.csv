@@ -1,5 +1,5 @@
 column,role,predictor_type,data_type,used_as_predictor,description
-camis,Identifier / prediction reference,,object,False,Observation identification or historical prediction timing.
+camis,Identifier / prediction reference,,str,False,Observation identification or historical prediction timing.
 reference_date,Identifier / prediction reference,,datetime64[us],False,Observation identification or historical prediction timing.
 historical_inspection_dates,Predictor,Numerical,int64,True,Number of observed inspection dates through the reference date.
 historical_inspection_count,Predictor,Numerical,int64,True,Number of observed inspection events through the reference date.
