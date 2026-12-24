@@ -1,9 +1,9 @@
 model,MAE,RMSE,R2,fit_seconds,base_model,parameters,model_group
-Ridge Regression - Tuned 2,8.594307264977454,12.17742251958531,0.11317186607301866,0.8427877000067383,Ridge Regression,"{""alpha"": 100.0}",Regularized Linear
-Histogram Gradient Boosting - Tuned 1,8.599196355644478,12.199935882272275,0.10988973649741796,4.689330699999118,Histogram Gradient Boosting,"{""learning_rate"": 0.05, ""max_iter"": 250, ""max_leaf_nodes"": 15}",Boosting
-Ridge Regression - Tuned 1,8.603527160734782,12.182305243288813,0.11246054890212254,1.2747242000186816,Ridge Regression,"{""alpha"": 1.0}",Regularized Linear
-Histogram Gradient Boosting - Tuned 3,8.61245178456054,12.278304038727095,0.09841748841241404,3.6760654999816325,Histogram Gradient Boosting,"{""l2_regularization"": 10.0, ""learning_rate"": 0.1, ""max_iter"": 150}",Boosting
-Random Forest - Tuned 3,8.75697438486196,12.296217181453724,0.09578488424840559,102.81521180001437,Random Forest,"{""max_depth"": 12, ""max_features"": 1.0, ""min_samples_leaf"": 10}",Tree Ensemble
-Histogram Gradient Boosting - Tuned 2,8.767653747867245,12.458273170554742,0.07179391535367818,5.619704599987017,Histogram Gradient Boosting,"{""learning_rate"": 0.1, ""max_iter"": 200, ""max_leaf_nodes"": 63}",Boosting
-Random Forest - Tuned 1,8.789667545812835,12.296307170363526,0.09577164934387494,39.807160500000464,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 10}",Tree Ensemble
-Random Forest - Tuned 2,8.857244635960676,12.367295523633464,0.08530103099608155,197.4982990999997,Random Forest,"{""max_depth"": 18, ""min_samples_leaf"": 3}",Tree Ensemble
+Ridge Regression - Tuned 2,8.594307264977454,12.17742251958531,0.11317186607301866,0.5190905999625102,Ridge Regression,"{""alpha"": 100.0}",Regularized Linear
+Histogram Gradient Boosting - Tuned 1,8.599196355644478,12.199935882272275,0.10988973649741796,3.192162699997425,Histogram Gradient Boosting,"{""learning_rate"": 0.05, ""max_iter"": 250, ""max_leaf_nodes"": 15}",Boosting
+Ridge Regression - Tuned 1,8.603527160734782,12.182305243288813,0.11246054890212254,0.5568244999740273,Ridge Regression,"{""alpha"": 1.0}",Regularized Linear
+Histogram Gradient Boosting - Tuned 3,8.61245178456054,12.278304038727095,0.09841748841241404,2.8370511999819428,Histogram Gradient Boosting,"{""l2_regularization"": 10.0, ""learning_rate"": 0.1, ""max_iter"": 150}",Boosting
+Random Forest - Tuned 3,8.75697438486196,12.296217181453724,0.09578488424840559,73.14427569997497,Random Forest,"{""max_depth"": 12, ""max_features"": 1.0, ""min_samples_leaf"": 10}",Tree Ensemble
+Histogram Gradient Boosting - Tuned 2,8.767653747867245,12.458273170554742,0.07179391535367818,4.861821099999361,Histogram Gradient Boosting,"{""learning_rate"": 0.1, ""max_iter"": 200, ""max_leaf_nodes"": 63}",Boosting
+Random Forest - Tuned 1,8.789667545812835,12.296307170363526,0.09577164934387494,26.962100100005046,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 10}",Tree Ensemble
+Random Forest - Tuned 2,8.857244635960676,12.367295523633464,0.08530103099608155,115.96247070003301,Random Forest,"{""max_depth"": 18, ""min_samples_leaf"": 3}",Tree Ensemble
