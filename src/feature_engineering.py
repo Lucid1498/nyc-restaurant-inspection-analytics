@@ -647,7 +647,7 @@ def build_activity_features(inspection_days):
     df_historical_features["reference_weekday"] = (
         df_historical_features[
             "reference_date"
-        ].dt.weekday
+        ].dt.day_of_week
     )
 
     return df_historical_features
