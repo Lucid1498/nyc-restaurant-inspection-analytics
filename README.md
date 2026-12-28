@@ -513,6 +513,8 @@ The repository contains detailed analytical reports organized by workflow stage.
 - [Prediction timing summary](results/09_project_summary/project_prediction_timing_summary.csv)
 - [Historical feature group summary](results/09_project_summary/project_historical_feature_group_summary.csv)
 - [Data dictionary](docs/data_dictionary.md)
+- [Analytical methodology](docs/methodology.md)
+- [Reproducibility guide](docs/reproducibility.md)
 - [Complete analytical results](results/)
 - [Complete visualization collection](figures/)
 
